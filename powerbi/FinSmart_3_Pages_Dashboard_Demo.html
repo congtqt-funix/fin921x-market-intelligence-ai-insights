@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>FinSmart BI Dashboard — Market Intelligence & AI-driven Insights (3 Trang)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #0b1120; color: #f1f5f9; padding: 20px 28px; }
+  .topbar { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 14px; margin-bottom: 18px; }
+  .brand h1 { font-size: 21px; color: #f8fafc; }
+  .brand p { font-size: 13px; color: #94a3b8; margin-top: 3px; }
+  .tabs { display: flex; gap: 10px; }
+  .tab { background: #1e293b; color: #cbd5e1; border: 1px solid #334155; padding: 9px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 13px; }
+  .tab.active { background: #2563eb; color: #fff; border-color: #3b82f6; }
+  .slicers { display: flex; gap: 12px; margin-bottom: 16px; align-items: center; font-size: 13px; color: #94a3b8; }
+  select { background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 6px 12px; border-radius: 6px; font-size: 13px; }
+  .page { display: none; }
+  .page.active { display: block; }
+  .kpis { display: grid; gap: 14px; margin-bottom: 18px; }
+  .kpis-4 { grid-template-columns: repeat(4, 1fr); }
+  .kpis-3 { grid-template-columns: repeat(3, 1fr); }
+  .kpis-2 { grid-template-columns: repeat(2, 1fr); }
+  .card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 16px 20px; }
+  .card h3 { font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; color: #94a3b8; margin-bottom: 6px; }
+  .val { font-size: 28px; font-weight: 800; color: #38bdf8; }
+  .val.red { color: #f87171; }
+  .val.green { color: #4ade80; }
+  .val.purple { color: #c084fc; }
+  .sub { font-size: 12px; color: #64748b; margin-top: 4px; }
+  .grid2 { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; margin-bottom: 16px; }
+  .bar-row { display: flex; align-items: center; gap: 10px; margin: 10px 0; font-size: 13px; }
+  .bar-label { width: 225px; color: #e2e8f0; }
+  .bar-track { flex: 1; background: #1e293b; height: 20px; border-radius: 6px; overflow: hidden; }
+  .bar-fill { height: 100%; background: #3b82f6; border-radius: 6px; }
+  .bar-fill.red { background: #ef4444; }
+  .bar-fill.purple { background: #a855f7; }
+  .bar-fill.green { background: #22c55e; }
+  .bar-num { width: 54px; text-align: right; font-weight: 700; color: #cbd5e1; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 8px; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid #1e293b; text-align: left; }
+  th { color: #93c5fd; font-weight: 600; background: #0f172a; }
+  tr:hover td { background: rgba(59,130,246,0.08); }
+  .pill { padding: 3px 9px; border-radius: 12px; font-size: 11px; font-weight: 700; cursor: pointer; display: inline-block; }
+  .pill.red { background: rgba(239,68,68,0.2); color: #fca5a5; border: 1px solid #ef4444; }
+  .pill.green { background: rgba(34,197,94,0.2); color: #86efac; border: 1px solid #22c55e; }
+  .pill.purple { background: rgba(168,85,247,0.2); color: #d8b4fe; border: 1px solid #a855f7; }
+  .scatter-box { position: relative; height: 255px; background: #0f172a; border: 1px solid #1e293b; border-radius: 10px; margin-top: 10px; overflow: hidden; }
+  .quad-line-x { position: absolute; top: 50%; left: 0; right: 0; border-top: 1px dashed #334155; }
+  .quad-line-y { position: absolute; left: 50%; top: 0; bottom: 0; border-left: 1px dashed #334155; }
+  .dot { position: absolute; width: 13px; height: 13px; border-radius: 50%; cursor: pointer; transition: transform 0.15s; }
+  .dot:hover { transform: scale(1.45); }
+  .quad-tag { position: absolute; font-size: 11px; color: #94a3b8; background: rgba(15,23,42,0.85); padding: 3px 8px; border-radius: 4px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">
+    <h1>FinSmart Executive BI — Market Intelligence & AI-driven Insights</h1>
+    <p>Nguồn dữ liệu Data Mart: <code>vw_market_voc_overview</code> • <code>vw_ai_transaction_matrix</code> • <code>vw_strategic_segments</code> (Bảng thước đo: <code>_MarketMeasures</code>)</p>
+  </div>
+  <div class="tabs">
+    <button class="tab active" onclick="switchPage(0)">Trang 1: Market & VoC (What)</button>
+    <button class="tab" onclick="switchPage(1)">Trang 2: AI vs Transaction Impact (So What)</button>
+    <button class="tab" onclick="switchPage(2)">Trang 3: Strategic Scatter Map (Now What)</button>
+  </div>
+</div>
+
+<!-- TRANG 1 -->
+<div class="page active" id="p0">
+  <div class="slicers">
+    <span>Bộ lọc tương tác (Slicers):</span>
+    <select onchange="filterCity(this.value)">
+      <option value="ALL">Thành phố (city): Tất cả (2,000)</option>
+      <option value="HCM">TP. Hồ Chí Minh (764)</option>
+      <option value="HN">Hà Nội (682)</option>
+      <option value="DN">Đà Nẵng (318)</option>
+    </select>
+    <select><option>Phiên bản (app_version): v3.1.0 – v3.5.0</option></select>
+    <select><option>Kênh (channel): Google Play, App Store, Hotline, Social</option></select>
+  </div>
+  <div class="kpis kpis-4">
+    <div class="card"><h3>Total Feedback</h3><div class="val" id="kpi_fb">2,000</div><div class="sub">COUNTROWS(vw_market_voc_overview)</div></div>
+    <div class="card"><h3>Avg Star Rating</h3><div class="val" id="kpi_star">2.46 ★</div><div class="sub">Mục tiêu chuẩn ngành: > 4.20 ★</div></div>
+    <div class="card"><h3>Negative Sentiment Rate %</h3><div class="val red" id="kpi_neg">64.80%</div><div class="sub">DIVIDE(Negative, Total, 0) * 100</div></div>
+    <div class="card"><h3>Positive Sentiment Rate %</h3><div class="val green" id="kpi_pos">14.50%</div><div class="sub">Neutral (Unmet Needs): 20.70%</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Clustered Bar Chart — Xếp hạng 6 nhóm Closed Taxonomy (pain_point_category)</h3>
+      <div class="bar-row"><span class="bar-label">Lỗi giao dịch & Hệ thống</span><div class="bar-track"><div class="bar-fill red" style="width:100%"></div></div><span class="bar-num">575</span></div>
+      <div class="bar-row"><span class="bar-label">Nhu cầu tính năng mới (Unmet)</span><div class="bar-track"><div class="bar-fill purple" style="width:72%"></div></div><span class="bar-num">414</span></div>
+      <div class="bar-row"><span class="bar-label">Phí dịch vụ & Chi phí ẩn</span><div class="bar-track"><div class="bar-fill" style="width:56%"></div></div><span class="bar-num">322</span></div>
+      <div class="bar-row"><span class="bar-label">Trải nghiệm tích cực</span><div class="bar-track"><div class="bar-fill green" style="width:50%"></div></div><span class="bar-num">290</span></div>
+      <div class="bar-row"><span class="bar-label">Trải nghiệm eKYC & Đăng nhập</span><div class="bar-track"><div class="bar-fill" style="width:38%"></div></div><span class="bar-num">220</span></div>
+      <div class="bar-row"><span class="bar-label">Chăm sóc khách hàng</span><div class="bar-track"><div class="bar-fill" style="width:31%"></div></div><span class="bar-num">179</span></div>
+    </div>
+    <div class="card">
+      <h3>Line Trend — Biến động Điểm Sao theo Phiên bản App (app_version)</h3>
+      <table>
+        <thead><tr><th>Phiên bản</th><th>Số phản hồi</th><th>Avg Rating</th><th>Biến động LAG()</th></tr></thead>
+        <tbody>
+          <tr><td>v3.1.0</td><td>340</td><td>2.68 ★</td><td>—</td></tr>
+          <tr><td>v3.2.0</td><td>375</td><td>2.61 ★</td><td>-0.07</td></tr>
+          <tr><td>v3.3.0</td><td>390</td><td>2.52 ★</td><td>-0.09</td></tr>
+          <tr><td><b>v3.4.0 (Sự cố)</b></td><td><b>536</b></td><td><span style="color:#f87171;font-weight:700">2.09 ★</span></td><td><span style="color:#f87171;font-weight:700">-0.43 ▼</span></td></tr>
+          <tr><td><b>v3.5.0 (Hotfix)</b></td><td>359</td><td><span style="color:#4ade80;font-weight:700">3.55 ★</span></td><td><span style="color:#4ade80;font-weight:700">+1.46 ▲</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- TRANG 2 -->
+<div class="page" id="p1">
+  <div class="kpis kpis-3">
+    <div class="card"><h3>Total Affected Transaction Volume</h3><div class="val">13.69 tỷ VNĐ</div><div class="sub">SUM(total_transaction_volume) trên 6 nhóm</div></div>
+    <div class="card"><h3>Blended Failure Rate % (Gia quyền SUM/SUM)</h3><div class="val red">10.97%</div><div class="sub">DIVIDE(SUM(failed_tx_count), SUM(total_transactions_run), 0)</div></div>
+    <div class="card"><h3>Affected User Churn Rate % (Gia quyền SUM/SUM)</h3><div class="val red">22.90%</div><div class="sub">DIVIDE(SUM(churned_users_count), SUM(total_impacted_users), 0)</div></div>
+  </div>
+  <div class="card" style="margin-bottom:16px;">
+    <h3>Clustered Column & Matrix Table — Đối chiếu Tỷ lệ Rời bỏ (group_churn_rate_pct) vs Tỷ lệ Lỗi giao dịch (tx_failure_rate_pct)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Nhóm Pain-point (pain_point_category)</th>
+          <th>Tính năng ảnh hưởng (feature_impacted)</th>
+          <th>Số User</th>
+          <th>Tỷ lệ Lỗi GD (%)</th>
+          <th>Tỷ lệ Churn (%)</th>
+          <th>Dòng tiền ảnh hưởng (VNĐ)</th>
+          <th>Severity</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:rgba(239,68,68,0.12)">
+          <td><b>Lỗi giao dịch & Hệ thống</b></td><td>Hạ tầng thanh toán & OTP</td><td>350</td>
+          <td><b style="color:#f87171">18.52%</b></td><td><b style="color:#f87171">38.29%</b></td><td><b>4,000,680,192</b></td><td>4.74 / 5</td>
+        </tr>
+        <tr>
+          <td>Chăm sóc khách hàng</td><td>Tổng đài & Kênh hỗ trợ in-app</td><td>179</td>
+          <td>12.76%</td><td><b style="color:#fca5a5">27.93%</b></td><td>2,130,009,788</td><td>4.75 / 5</td>
+        </tr>
+        <tr>
+          <td>Phí dịch vụ & Chi phí ẩn</td><td>Chính sách biểu phí</td><td>200</td>
+          <td>8.50%</td><td>25.00%</td><td>2,348,005,306</td><td>4.43 / 5</td>
+        </tr>
+        <tr>
+          <td>Trải nghiệm eKYC & Đăng nhập</td><td>Module eKYC & Sinh trắc học</td><td>130</td>
+          <td>7.95%</td><td>20.00%</td><td>1,568,909,667</td><td>3.68 / 5</td>
+        </tr>
+        <tr>
+          <td>Nhu cầu tính năng mới (Unmet Needs)</td><td>Phát triển tính năng mới</td><td>180</td>
+          <td>4.54%</td><td><b style="color:#4ade80">3.33%</b></td><td>1,989,959,396</td><td>2.00 / 5</td>
+        </tr>
+        <tr>
+          <td>Trải nghiệm tích cực</td><td>Trải nghiệm chung</td><td>140</td>
+          <td>3.33%</td><td><b style="color:#4ade80">2.86%</b></td><td>1,657,941,971</td><td>1.00 / 5</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- TRANG 3 -->
+<div class="page" id="p2">
+  <div class="kpis kpis-2">
+    <div class="card"><h3>High Value at Risk Volume (154 Khách VIP rủi ro cao)</h3><div class="val red">3.42 tỷ VNĐ</div><div class="sub">CALCULATE(SUM(total_spend), strategic_segment = "High-Value at Risk")</div></div>
+    <div class="card"><h3>Unmet Needs User Count (Cơ hội tính năng mới)</h3><div class="val purple">180 Users</div><div class="sub">CALCULATE(COUNTROWS(vw_strategic_segments), has_unmet_needs = 1)</div></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Scatter Chart 4 Góc Phần Tư — X: total_spend | Y: negative_complaint_count (Bấm chấm màu để lọc bảng)</h3>
+      <div class="scatter-box">
+        <div class="quad-line-x"></div><div class="quad-line-y"></div>
+        <span class="quad-tag" style="top:10px;right:12px;color:#fca5a5;">Góc phải trên: High-Value at Risk (154 VIP)</span>
+        <span class="quad-tag" style="bottom:10px;right:12px;color:#86efac;">Góc phải dưới: High-Value Loyals</span>
+        <span class="quad-tag" style="bottom:10px;left:12px;color:#d8b4fe;">Vùng Tím: Unmet Need Seekers</span>
+        <!-- Red dots -->
+        <div class="dot" style="background:#ef4444;top:22%;left:86%" onclick="filterSeg('RISK')" title="User 1390 - 48M - 3 khiếu nại"></div>
+        <div class="dot" style="background:#ef4444;top:28%;left:82%" onclick="filterSeg('RISK')" title="User 1410 - 48M - 3 khiếu nại"></div>
+        <div class="dot" style="background:#ef4444;top:34%;left:76%" onclick="filterSeg('RISK')" title="User 1105 - 48M - 2 khiếu nại"></div>
+        <div class="dot" style="background:#ef4444;top:18%;left:91%" onclick="filterSeg('RISK')" title="User 1635 - 50M - 2 khiếu nại"></div>
+        <!-- Green dots -->
+        <div class="dot" style="background:#22c55e;top:78%;left:88%" onclick="filterSeg('LOYAL')" title="User 1925 - 53M - 0 khiếu nại"></div>
+        <div class="dot" style="background:#22c55e;top:82%;left:80%" onclick="filterSeg('LOYAL')" title="User 1880 - 50M - 0 khiếu nại"></div>
+        <!-- Purple dots -->
+        <div class="dot" style="background:#a855f7;top:74%;left:36%" onclick="filterSeg('UNMET')" title="Unmet Need Seekers - Split Bill & Tích lũy tiền lẻ"></div>
+        <div class="dot" style="background:#a855f7;top:68%;left:42%" onclick="filterSeg('UNMET')" title="Unmet Need Seekers - Liên kết Apple Pay"></div>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;">
+        <span class="pill red" onclick="filterSeg('RISK')">Lọc High-Value at Risk</span>
+        <span class="pill purple" onclick="filterSeg('UNMET')">Lọc Unmet Need Seekers</span>
+        <span class="pill green" onclick="filterSeg('ALL')">Hiện tất cả</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Strategic Action Table — Đề xuất Hành động tự động từ GenAI</h3>
+      <table id="action_tbl">
+        <thead><tr><th>user_id</th><th>Chi tiêu</th><th>Phân khúc</th><th>Khuyến nghị hành động (latest_ai_recommendation)</th></tr></thead>
+        <tbody>
+          <tr data-seg="RISK"><td>1390</td><td>48.0M</td><td><span class="pill red">High-Value at Risk</span></td><td>Chuyển tiếp cuộc gọi gặp nhân viên CSKH trong 2 phút & tặng voucher VIP</td></tr>
+          <tr data-seg="RISK"><td>1105</td><td>48.0M</td><td><span class="pill red">High-Value at Risk</span></td><td>Mở rộng băng thông thanh toán 11h–13h và tối ưu retry OTP</td></tr>
+          <tr data-seg="UNMET"><td>1685</td><td>45.0M</td><td><span class="pill purple">Unmet Need Seekers</span></td><td>Ưu tiên đưa vào Roadmap tính năng Chia tiền nhóm (Split Bill) & Tích lũy tiền lẻ</td></tr>
+          <tr data-seg="LOYAL"><td>1925</td><td>53.0M</td><td><span class="pill green">High-Value Loyals</span></td><td>Duy trì hiệu năng và gói thành viên miễn phí giao dịch</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+function switchPage(idx) {
+  document.querySelectorAll('.page').forEach((p, i) => p.classList.toggle('active', i === idx));
+  document.querySelectorAll('.tab').forEach((t, i) => t.classList.toggle('active', i === idx));
+}
+function filterCity(c) {
+  const map = {
+    ALL: ['2,000', '2.46 ★', '64.80%', '14.50%'],
+    HCM: ['764', '2.41 ★', '66.10%', '13.87%'],
+    HN:  ['682', '2.49 ★', '63.93%', '14.96%'],
+    DN:  ['318', '2.51 ★', '63.21%', '15.09%']
+  }[c];
+  document.getElementById('kpi_fb').textContent = map[0];
+  document.getElementById('kpi_star').textContent = map[1];
+  document.getElementById('kpi_neg').textContent = map[2];
+  document.getElementById('kpi_pos').textContent = map[3];
+}
+function filterSeg(seg) {
+  document.querySelectorAll('#action_tbl tbody tr').forEach(r => {
+    r.style.display = (seg === 'ALL' || r.dataset.seg === seg) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>

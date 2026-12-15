@@ -1,0 +1,1001 @@
+user_id,full_name,city,age_group,income_tier,churn_status,total_spend,tx_count,fee_paid,negative_complaint_count,has_unmet_needs,latest_ai_recommendation,spending_tier_quintile,strategic_segment
+1650,Khách hàng 1650,Hà Nội,25-34,Trung bình (10-25M),No,53000000.0,6,65000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1925,Khách hàng 1925,Hà Nội,25-34,Trung bình (10-25M),No,53000000.0,6,15000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1635,Khách hàng 1635,Đà Nẵng,25-34,Khá (25-50M),No,50000000.0,6,175000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1645,Khách hàng 1645,Đà Nẵng,25-34,Trung bình (10-25M),No,50000000.0,6,125000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1880,Khách hàng 1880,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,50000000.0,6,75000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1105,Khách hàng 1105,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,48000000.0,6,165000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1205,Khách hàng 1205,Hà Nội,35-44,Khá (25-50M),No,48000000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1225,Khách hàng 1225,Hải Phòng,25-34,Thấp (<10M),No,48000000.0,6,165000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1305,Khách hàng 1305,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,48000000.0,6,190000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1340,Khách hàng 1340,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,48000000.0,6,100000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1390,Khách hàng 1390,Hà Nội,25-34,Khá (25-50M),Yes,48000000.0,6,65000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1410,Khách hàng 1410,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,48000000.0,6,115000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1585,Khách hàng 1585,Hà Nội,45+,Trung bình (10-25M),No,48000000.0,6,25000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1440,Khách hàng 1440,Đà Nẵng,25-34,Thấp (<10M),No,46000000.0,6,50000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1450,Khách hàng 1450,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,46000000.0,6,150000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1535,Khách hàng 1535,Hà Nội,25-34,Trung bình (10-25M),No,46000000.0,6,150000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1135,Khách hàng 1135,Đà Nẵng,18-24,Trung bình (10-25M),No,45000000.0,6,125000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1665,Khách hàng 1665,Hà Nội,25-34,Trung bình (10-25M),No,45000000.0,6,0.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1685,Khách hàng 1685,Hà Nội,45+,Trung bình (10-25M),Yes,45000000.0,6,25000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1815,Khách hàng 1815,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,45000000.0,6,50000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1245,Khách hàng 1245,Hà Nội,35-44,Thấp (<10M),No,43000000.0,6,140000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1285,Khách hàng 1285,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,43000000.0,6,165000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1480,Khách hàng 1480,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,43000000.0,6,165000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1520,Khách hàng 1520,Đà Nẵng,18-24,Trung bình (10-25M),No,43000000.0,6,175000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1560,Khách hàng 1560,Hà Nội,25-34,Khá (25-50M),Yes,43000000.0,6,100000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1660,Khách hàng 1660,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,43000000.0,6,125000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1690,Khách hàng 1690,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,43000000.0,6,165000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1860,Khách hàng 1860,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,43000000.0,6,140000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1985,Khách hàng 1985,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,43000000.0,6,75000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1515,Khách hàng 1515,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,41000000.0,6,65000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1625,Khách hàng 1625,TP. Hồ Chí Minh,45+,Khá (25-50M),No,41000000.0,6,100000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1670,Khách hàng 1670,Đà Nẵng,25-34,Trung bình (10-25M),No,41000000.0,6,155000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1790,Khách hàng 1790,TP. Hồ Chí Minh,45+,Thấp (<10M),No,41000000.0,6,130000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1100,Khách hàng 1100,TP. Hồ Chí Minh,18-24,Khá (25-50M),Yes,40000000.0,6,175000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1155,Khách hàng 1155,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,40000000.0,6,50000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1165,Khách hàng 1165,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,40000000.0,6,75000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1175,Khách hàng 1175,Hải Phòng,25-34,Trung bình (10-25M),No,40000000.0,6,75000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1355,Khách hàng 1355,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,40000000.0,6,0.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1425,Khách hàng 1425,Bình Dương,25-34,Trung bình (10-25M),No,40000000.0,6,0.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1895,Khách hàng 1895,TP. Hồ Chí Minh,25-34,Cao (>50M),No,40000000.0,6,150000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1915,Khách hàng 1915,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,40000000.0,6,150000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1120,Khách hàng 1120,Đà Nẵng,35-44,Thấp (<10M),Yes,39000000.0,6,145000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1275,Khách hàng 1275,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,39000000.0,6,100000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1295,Khách hàng 1295,Đà Nẵng,18-24,Thấp (<10M),No,39000000.0,6,65000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1310,Khách hàng 1310,Hà Nội,25-34,Khá (25-50M),No,39000000.0,6,145000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1505,Khách hàng 1505,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,39000000.0,6,115000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1545,Khách hàng 1545,Hà Nội,25-34,Trung bình (10-25M),No,39000000.0,6,65000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1820,Khách hàng 1820,Đà Nẵng,25-34,Thấp (<10M),No,39000000.0,6,115000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1945,Khách hàng 1945,Hà Nội,25-34,Thấp (<10M),No,39000000.0,6,65000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1975,Khách hàng 1975,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,39000000.0,6,80000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+2000,Khách hàng 2000,Hà Nội,18-24,Khá (25-50M),No,39000000.0,6,0.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1005,Khách hàng 1005,TP. Hồ Chí Minh,25-34,Cao (>50M),Yes,38000000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1015,Khách hàng 1015,Hà Nội,35-44,Thấp (<10M),Yes,38000000.0,6,75000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1080,Khách hàng 1080,Đà Nẵng,25-34,Trung bình (10-25M),Yes,38000000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1095,Khách hàng 1095,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,38000000.0,6,65000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1240,Khách hàng 1240,Hải Phòng,25-34,Trung bình (10-25M),No,38000000.0,6,50000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1345,Khách hàng 1345,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,38000000.0,6,50000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1350,Khách hàng 1350,Bình Dương,45+,Khá (25-50M),No,38000000.0,6,75000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1360,Khách hàng 1360,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,38000000.0,6,190000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1395,Khách hàng 1395,TP. Hồ Chí Minh,35-44,Thấp (<10M),Yes,38000000.0,6,140000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1435,Khách hàng 1435,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,38000000.0,6,100000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1445,Khách hàng 1445,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,38000000.0,6,0.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1475,Khách hàng 1475,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,38000000.0,6,50000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1495,Khách hàng 1495,Bình Dương,25-34,Trung bình (10-25M),No,38000000.0,6,90000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1525,Khách hàng 1525,Đà Nẵng,25-34,Trung bình (10-25M),No,38000000.0,6,100000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1620,Khách hàng 1620,Hà Nội,18-24,Khá (25-50M),No,38000000.0,6,100000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1720,Khách hàng 1720,Hà Nội,18-24,Thấp (<10M),No,38000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1850,Khách hàng 1850,Hà Nội,25-34,Thấp (<10M),No,38000000.0,6,100000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1875,Khách hàng 1875,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,38000000.0,6,115000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1920,Khách hàng 1920,Hà Nội,18-24,Trung bình (10-25M),No,38000000.0,6,75000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1010,Khách hàng 1010,Hà Nội,18-24,Trung bình (10-25M),Yes,36000000.0,6,15000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1055,Khách hàng 1055,TP. Hồ Chí Minh,45+,Cao (>50M),Yes,36000000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1085,Khách hàng 1085,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,36000000.0,6,65000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1090,Khách hàng 1090,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,36000000.0,6,90000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1150,Khách hàng 1150,Hà Nội,18-24,Trung bình (10-25M),No,36000000.0,6,90000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1195,Khách hàng 1195,Hà Nội,25-34,Thấp (<10M),No,36000000.0,6,115000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1200,Khách hàng 1200,Đà Nẵng,18-24,Trung bình (10-25M),No,36000000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1210,Khách hàng 1210,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,36000000.0,6,25000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1215,Khách hàng 1215,Đà Nẵng,18-24,Thấp (<10M),No,36000000.0,6,130000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1235,Khách hàng 1235,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,36000000.0,6,15000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1260,Khách hàng 1260,Đà Nẵng,25-34,Khá (25-50M),No,36000000.0,6,65000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1370,Khách hàng 1370,Hà Nội,25-34,Thấp (<10M),Yes,36000000.0,6,90000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1380,Khách hàng 1380,Hà Nội,25-34,Trung bình (10-25M),Yes,36000000.0,6,130000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1500,Khách hàng 1500,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,36000000.0,6,115000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1555,Khách hàng 1555,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,36000000.0,6,50000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1570,Khách hàng 1570,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,36000000.0,6,125000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1590,Khách hàng 1590,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,36000000.0,6,100000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1600,Khách hàng 1600,Hà Nội,25-34,Trung bình (10-25M),No,36000000.0,6,65000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1680,Khách hàng 1680,Hà Nội,35-44,Trung bình (10-25M),No,36000000.0,6,100000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1770,Khách hàng 1770,Đà Nẵng,25-34,Trung bình (10-25M),No,36000000.0,6,105000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1785,Khách hàng 1785,Đà Nẵng,45+,Thấp (<10M),No,36000000.0,6,115000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1865,Khách hàng 1865,Hà Nội,35-44,Khá (25-50M),No,36000000.0,6,15000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1885,Khách hàng 1885,Bình Dương,25-34,Thấp (<10M),No,36000000.0,6,125000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1980,Khách hàng 1980,Đà Nẵng,45+,Trung bình (10-25M),No,36000000.0,6,50000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1990,Khách hàng 1990,Đà Nẵng,25-34,Khá (25-50M),No,36000000.0,6,25000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1060,Khách hàng 1060,Hà Nội,18-24,Thấp (<10M),Yes,35000000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1300,Khách hàng 1300,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,35000000.0,6,100000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1540,Khách hàng 1540,Hà Nội,25-34,Trung bình (10-25M),No,35000000.0,6,25000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1870,Khách hàng 1870,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,35000000.0,6,50000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1180,Khách hàng 1180,Hà Nội,25-34,Khá (25-50M),No,34000000.0,6,15000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1230,Khách hàng 1230,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,34000000.0,6,40000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1270,Khách hàng 1270,Hà Nội,25-34,Trung bình (10-25M),No,34000000.0,6,65000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1385,Khách hàng 1385,Bình Dương,45+,Thấp (<10M),Yes,34000000.0,6,65000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1405,Khách hàng 1405,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,34000000.0,6,140000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1420,Khách hàng 1420,Đà Nẵng,25-34,Khá (25-50M),No,34000000.0,6,15000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1485,Khách hàng 1485,Đà Nẵng,18-24,Trung bình (10-25M),No,34000000.0,6,105000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1575,Khách hàng 1575,Đà Nẵng,25-34,Trung bình (10-25M),Yes,34000000.0,6,15000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1605,Khách hàng 1605,Cần Thơ,18-24,Trung bình (10-25M),No,34000000.0,6,125000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1640,Khách hàng 1640,Cần Thơ,18-24,Khá (25-50M),No,34000000.0,6,90000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1675,Khách hàng 1675,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,34000000.0,6,90000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1700,Khách hàng 1700,Hà Nội,25-34,Khá (25-50M),No,34000000.0,6,15000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1730,Khách hàng 1730,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,34000000.0,6,115000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1795,Khách hàng 1795,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,34000000.0,6,45000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1800,Khách hàng 1800,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,34000000.0,6,65000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1810,Khách hàng 1810,Hà Nội,25-34,Thấp (<10M),No,34000000.0,6,50000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1830,Khách hàng 1830,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,34000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1910,Khách hàng 1910,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,34000000.0,6,65000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1930,Khách hàng 1930,Bình Dương,18-24,Cao (>50M),No,34000000.0,6,90000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1965,Khách hàng 1965,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,34000000.0,6,80000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1050,Khách hàng 1050,Bình Dương,18-24,Thấp (<10M),Yes,33000000.0,6,75000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1065,Khách hàng 1065,Hà Nội,25-34,Trung bình (10-25M),Yes,33000000.0,6,50000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1130,Khách hàng 1130,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,33000000.0,6,115000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1315,Khách hàng 1315,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,33000000.0,6,0.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1595,Khách hàng 1595,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,33000000.0,6,50000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1740,Khách hàng 1740,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,33000000.0,6,50000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1845,Khách hàng 1845,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,33000000.0,6,25000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1855,Khách hàng 1855,Hà Nội,25-34,Khá (25-50M),No,33000000.0,6,75000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1125,Khách hàng 1125,Hà Nội,35-44,Thấp (<10M),Yes,32000000.0,6,80000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1375,Khách hàng 1375,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,32000000.0,6,130000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1630,Khách hàng 1630,Hà Nội,25-34,Trung bình (10-25M),No,32000000.0,6,145000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1835,Khách hàng 1835,Hà Nội,18-24,Khá (25-50M),No,32000000.0,6,65000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1045,Khách hàng 1045,Hà Nội,25-34,Thấp (<10M),Yes,31000000.0,6,140000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1070,Khách hàng 1070,Đà Nẵng,35-44,Khá (25-50M),Yes,31000000.0,6,75000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1145,Khách hàng 1145,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,31000000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1170,Khách hàng 1170,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,31000000.0,6,115000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1190,Khách hàng 1190,TP. Hồ Chí Minh,25-34,Cao (>50M),No,31000000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1320,Khách hàng 1320,Hà Nội,18-24,Trung bình (10-25M),No,31000000.0,6,55000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1400,Khách hàng 1400,Hà Nội,25-34,Trung bình (10-25M),Yes,31000000.0,6,80000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1510,Khách hàng 1510,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,31000000.0,6,65000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1615,Khách hàng 1615,Hà Nội,25-34,Trung bình (10-25M),No,31000000.0,6,15000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1655,Khách hàng 1655,Bình Dương,25-34,Khá (25-50M),No,31000000.0,6,65000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1710,Khách hàng 1710,Bình Dương,25-34,Khá (25-50M),No,31000000.0,6,75000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1745,Khách hàng 1745,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,31000000.0,6,15000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1890,Khách hàng 1890,Bình Dương,25-34,Trung bình (10-25M),No,31000000.0,6,90000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1940,Khách hàng 1940,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,31000000.0,6,50000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1950,Khách hàng 1950,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,31000000.0,6,0.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1955,Khách hàng 1955,Hà Nội,18-24,Trung bình (10-25M),No,31000000.0,6,100000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1995,Khách hàng 1995,Hà Nội,18-24,Khá (25-50M),No,31000000.0,6,50000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1030,Khách hàng 1030,Đà Nẵng,45+,Trung bình (10-25M),Yes,29000000.0,6,55000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1035,Khách hàng 1035,Hà Nội,18-24,Trung bình (10-25M),Yes,29000000.0,6,15000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1075,Khách hàng 1075,Hà Nội,45+,Thấp (<10M),Yes,29000000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1140,Khách hàng 1140,Đà Nẵng,25-34,Thấp (<10M),No,29000000.0,6,70000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1280,Khách hàng 1280,Hà Nội,35-44,Khá (25-50M),No,29000000.0,6,40000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1290,Khách hàng 1290,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,29000000.0,6,65000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1325,Khách hàng 1325,Hà Nội,35-44,Trung bình (10-25M),No,29000000.0,6,15000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1365,Khách hàng 1365,Đà Nẵng,25-34,Trung bình (10-25M),Yes,29000000.0,6,40000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1530,Khách hàng 1530,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,29000000.0,6,30000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1565,Khách hàng 1565,Hà Nội,25-34,Trung bình (10-25M),Yes,29000000.0,6,15000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1695,Khách hàng 1695,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,29000000.0,6,55000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1735,Khách hàng 1735,Cần Thơ,18-24,Trung bình (10-25M),No,29000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1750,Khách hàng 1750,Hà Nội,35-44,Cao (>50M),No,29000000.0,6,65000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1755,Khách hàng 1755,Hà Nội,25-34,Trung bình (10-25M),No,29000000.0,6,55000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1780,Khách hàng 1780,Hà Nội,45+,Trung bình (10-25M),No,29000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1905,Khách hàng 1905,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,29000000.0,6,15000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1935,Khách hàng 1935,Hải Phòng,18-24,Trung bình (10-25M),No,29000000.0,6,15000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1960,Khách hàng 1960,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,29000000.0,6,50000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1110,Khách hàng 1110,Hà Nội,25-34,Cao (>50M),Yes,28000000.0,6,65000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1160,Khách hàng 1160,Đà Nẵng,18-24,Khá (25-50M),No,28000000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1020,Khách hàng 1020,TP. Hồ Chí Minh,35-44,Khá (25-50M),Yes,27000000.0,6,85000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1115,Khách hàng 1115,Bình Dương,18-24,Thấp (<10M),Yes,27000000.0,6,65000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1255,Khách hàng 1255,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,27000000.0,6,40000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1330,Khách hàng 1330,TP. Hồ Chí Minh,25-34,Cao (>50M),No,27000000.0,6,15000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1415,Khách hàng 1415,Hà Nội,45+,Khá (25-50M),No,27000000.0,6,65000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1460,Khách hàng 1460,Hà Nội,18-24,Khá (25-50M),No,27000000.0,6,55000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1490,Khách hàng 1490,Hà Nội,45+,Trung bình (10-25M),No,27000000.0,6,70000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1705,Khách hàng 1705,TP. Hồ Chí Minh,25-34,Cao (>50M),No,27000000.0,6,105000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1185,Khách hàng 1185,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,26000000.0,6,90000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1250,Khách hàng 1250,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,26000000.0,6,65000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1465,Khách hàng 1465,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,26000000.0,6,100000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1970,Khách hàng 1970,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,26000000.0,6,25000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1025,Khách hàng 1025,Bình Dương,35-44,Trung bình (10-25M),Yes,25000000.0,6,30000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1610,Khách hàng 1610,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,25000000.0,6,65000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1760,Khách hàng 1760,Hải Phòng,25-34,Trung bình (10-25M),No,25000000.0,6,30000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1040,Khách hàng 1040,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,24000000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1220,Khách hàng 1220,Hà Nội,18-24,Thấp (<10M),No,24000000.0,6,55000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1265,Khách hàng 1265,Cần Thơ,25-34,Thấp (<10M),No,24000000.0,6,55000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,1,High-Value at Risk
+1715,Khách hàng 1715,Bình Dương,25-34,Trung bình (10-25M),No,24000000.0,6,55000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1765,Khách hàng 1765,Bình Dương,18-24,Trung bình (10-25M),No,24000000.0,6,55000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1840,Khách hàng 1840,Hà Nội,25-34,Thấp (<10M),No,24000000.0,6,25000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1900,Khách hàng 1900,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,24000000.0,6,25000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,1,High-Value Loyals
+1335,Khách hàng 1335,TP. Hồ Chí Minh,45+,Thấp (<10M),No,22000000.0,6,40000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1430,Khách hàng 1430,Đà Nẵng,25-34,Trung bình (10-25M),No,22000000.0,6,30000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,1,High-Value at Risk
+1455,Khách hàng 1455,TP. Hồ Chí Minh,45+,Thấp (<10M),No,22000000.0,6,65000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1550,Khách hàng 1550,Đà Nẵng,25-34,Trung bình (10-25M),No,22000000.0,6,25000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1580,Khách hàng 1580,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,22000000.0,6,40000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,1,High-Value at Risk
+1805,Khách hàng 1805,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,22000000.0,6,55000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1825,Khách hàng 1825,Hà Nội,18-24,Trung bình (10-25M),No,22000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1470,Khách hàng 1470,Hà Nội,18-24,Thấp (<10M),No,20000000.0,6,60000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,1,High-Value at Risk
+1725,Khách hàng 1725,Cần Thơ,25-34,Trung bình (10-25M),No,20000000.0,6,30000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1775,Khách hàng 1775,Cần Thơ,25-34,Trung bình (10-25M),No,20000000.0,6,15000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,1,High-Value Loyals
+1407,Khách hàng 1407,Hải Phòng,25-34,Trung bình (10-25M),No,13000000.0,6,201100.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,High-Value at Risk
+1569,Khách hàng 1569,Hà Nội,25-34,Trung bình (10-25M),Yes,12427879.1,6,225639.4,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,High-Value at Risk
+1856,Khách hàng 1856,Đà Nẵng,25-34,Trung bình (10-25M),No,12291057.71,6,201455.29,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,High-Value Loyals
+1937,Khách hàng 1937,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,12004545.39,6,125022.73,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,High-Value Loyals
+1684,Khách hàng 1684,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,12000000.0,6,220000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,High-Value Loyals
+1949,Khách hàng 1949,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,12000000.0,6,180000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,High-Value Loyals
+1347,Khách hàng 1347,Bình Dương,18-24,Trung bình (10-25M),No,10985835.39,6,124429.18,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,High-Value at Risk
+1514,Khách hàng 1514,Đà Nẵng,45+,Trung bình (10-25M),No,10943378.35,6,189466.89,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,High-Value at Risk
+1054,Khách hàng 1054,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,10500000.0,6,180000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1344,Khách hàng 1344,Hà Nội,35-44,Trung bình (10-25M),No,10500000.0,6,61100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,High-Value at Risk
+1494,Khách hàng 1494,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,10500000.0,6,140000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,High-Value at Risk
+1984,Khách hàng 1984,Hà Nội,25-34,Trung bình (10-25M),No,10500000.0,6,101100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,High-Value Loyals
+1997,Khách hàng 1997,Hà Nội,18-24,Trung bình (10-25M),No,10447887.02,6,164439.44,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,High-Value Loyals
+1639,Khách hàng 1639,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,10439561.71,6,142197.81,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,High-Value at Risk
+1194,Khách hàng 1194,Đà Nẵng,35-44,Trung bình (10-25M),No,10404513.9,6,113122.57,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1486,Khách hàng 1486,Đà Nẵng,35-44,Thấp (<10M),No,10400000.0,6,160000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,High-Value at Risk
+1198,Khách hàng 1198,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,10384017.3,6,126420.09,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1817,Khách hàng 1817,Hà Nội,25-34,Trung bình (10-25M),No,10334847.3,6,72774.24,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,High-Value Loyals
+1383,Khách hàng 1383,Cần Thơ,18-24,Thấp (<10M),Yes,10283396.76,6,71416.98,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,High-Value at Risk
+1147,Khách hàng 1147,Hà Nội,18-24,Trung bình (10-25M),No,10150000.0,6,120000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1411,Khách hàng 1411,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,10100000.0,6,100000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,High-Value at Risk
+1457,Khách hàng 1457,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,10096508.1,6,151582.54,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,High-Value at Risk
+1109,Khách hàng 1109,Đà Nẵng,35-44,Trung bình (10-25M),Yes,10050000.0,6,160000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1236,Khách hàng 1236,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,10012241.07,6,184811.21,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1003,Khách hàng 1003,Hà Nội,18-24,Trung bình (10-25M),Yes,10000000.0,6,161100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,High-Value at Risk
+1524,Khách hàng 1524,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,9974359.27,6,123371.8,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1811,Khách hàng 1811,Hà Nội,25-34,Trung bình (10-25M),No,9846048.06,6,124230.24,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1441,Khách hàng 1441,Hà Nội,35-44,Trung bình (10-25M),No,9800000.0,6,121100.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1641,Khách hàng 1641,Hà Nội,18-24,Thấp (<10M),No,9800000.0,6,160000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1707,Khách hàng 1707,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,9748121.41,6,168740.61,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1791,Khách hàng 1791,Hà Nội,25-34,Khá (25-50M),No,9717850.09,6,123589.25,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1027,Khách hàng 1027,Đà Nẵng,25-34,Khá (25-50M),Yes,9709660.11,6,129648.3,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1429,Khách hàng 1429,Hà Nội,25-34,Khá (25-50M),No,9700000.0,6,140000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1797,Khách hàng 1797,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,9700000.0,6,180000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1646,Khách hàng 1646,Hà Nội,25-34,Trung bình (10-25M),No,9682523.44,6,105912.62,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1891,Khách hàng 1891,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,9609405.0,6,165547.03,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1206,Khách hàng 1206,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,9600000.0,6,140000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1761,Khách hàng 1761,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,9600000.0,6,180000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1799,Khách hàng 1799,Đà Nẵng,25-34,Thấp (<10M),No,9565031.12,6,85325.16,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1488,Khách hàng 1488,Đà Nẵng,18-24,Cao (>50M),No,9545347.33,6,142726.74,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1443,Khách hàng 1443,Hà Nội,18-24,Trung bình (10-25M),No,9500000.0,6,180000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1869,Khách hàng 1869,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,9500000.0,6,140000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1673,Khách hàng 1673,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,9475082.59,6,126375.41,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1318,Khách hàng 1318,Hà Nội,25-34,Khá (25-50M),No,9468931.05,6,143444.66,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1583,Khách hàng 1583,Hà Nội,25-34,Khá (25-50M),No,9464642.8,6,164823.21,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1879,Khách hàng 1879,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,9451020.36,6,104755.1,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1651,Khách hàng 1651,Hải Phòng,25-34,Thấp (<10M),No,9431160.94,6,128855.8,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1523,Khách hàng 1523,Đà Nẵng,18-24,Khá (25-50M),No,9400000.0,6,140000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1774,Khách hàng 1774,Hà Nội,25-34,Thấp (<10M),No,9342701.3,6,151213.5,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1731,Khách hàng 1731,Hà Nội,25-34,Khá (25-50M),No,9325200.95,6,122726.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1192,Khách hàng 1192,TP. Hồ Chí Minh,35-44,Khá (25-50M),No,9300000.0,6,141100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1536,Khách hàng 1536,Hải Phòng,35-44,Thấp (<10M),No,9300000.0,6,81100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1396,Khách hàng 1396,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,9252935.05,6,122114.68,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1648,Khách hàng 1648,Hà Nội,18-24,Thấp (<10M),No,9228318.4,6,146141.59,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1832,Khách hàng 1832,Hà Nội,25-34,Trung bình (10-25M),No,9186284.92,6,127031.43,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1298,Khách hàng 1298,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,9158239.76,6,131791.2,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1624,Khách hàng 1624,Đà Nẵng,45+,Trung bình (10-25M),No,9149051.18,6,145745.26,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1322,Khách hàng 1322,Hà Nội,18-24,Cao (>50M),No,9100000.0,6,161100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1796,Khách hàng 1796,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,9096438.0,6,95482.19,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1602,Khách hàng 1602,Cần Thơ,25-34,Thấp (<10M),No,9064171.87,6,104320.86,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1724,Khách hàng 1724,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,9064076.05,6,162820.38,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1672,Khách hàng 1672,Hà Nội,25-34,Thấp (<10M),No,9061563.68,6,105057.82,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1302,Khách hàng 1302,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,9000000.0,6,61100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1496,Khách hàng 1496,Đà Nẵng,25-34,Trung bình (10-25M),No,9000000.0,6,21100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1952,Khách hàng 1952,Hà Nội,25-34,Trung bình (10-25M),No,9000000.0,6,100000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1266,Khách hàng 1266,Hà Nội,18-24,Thấp (<10M),No,8960387.25,6,133301.94,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1483,Khách hàng 1483,Đà Nẵng,25-34,Trung bình (10-25M),No,8900000.0,6,160000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1384,Khách hàng 1384,Hà Nội,25-34,Trung bình (10-25M),Yes,8887228.71,6,101936.14,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1437,Khách hàng 1437,Cần Thơ,25-34,Trung bình (10-25M),No,8863936.1,6,62819.68,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1629,Khách hàng 1629,TP. Hồ Chí Minh,45+,Thấp (<10M),No,8834135.96,6,163170.68,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1088,Khách hàng 1088,Hà Nội,18-24,Cao (>50M),Yes,8800000.0,6,120000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1612,Khách hàng 1612,Hà Nội,45+,Trung bình (10-25M),No,8764522.48,6,71322.62,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1207,Khách hàng 1207,Hà Nội,18-24,Trung bình (10-25M),No,8736946.12,6,64284.73,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1803,Khách hàng 1803,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,8729742.26,6,66148.71,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1596,Khách hàng 1596,Hà Nội,18-24,Trung bình (10-25M),No,8719951.24,6,127099.76,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1101,Khách hàng 1101,Cần Thơ,18-24,Khá (25-50M),Yes,8713311.94,6,106066.56,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1157,Khách hàng 1157,Hà Nội,18-24,Thấp (<10M),No,8700000.0,6,140000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1872,Khách hàng 1872,Cần Thơ,25-34,Trung bình (10-25M),No,8663926.5,6,128319.64,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1884,Khách hàng 1884,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,8634811.25,6,48174.05,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1478,Khách hàng 1478,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8624836.33,6,105124.18,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1136,Khách hàng 1136,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,8601345.23,6,113006.72,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1644,Khách hàng 1644,Hà Nội,18-24,Trung bình (10-25M),No,8600000.0,6,140000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1674,Khách hàng 1674,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,8600000.0,6,120000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1873,Khách hàng 1873,Hà Nội,18-24,Trung bình (10-25M),No,8600000.0,6,100000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1431,Khách hàng 1431,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,8586992.84,6,32934.96,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1417,Khách hàng 1417,Hà Nội,45+,Khá (25-50M),No,8585149.84,6,70425.75,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1516,Khách hàng 1516,Hà Nội,18-24,Khá (25-50M),No,8561529.48,6,103657.65,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1381,Khách hàng 1381,Hà Nội,25-34,Khá (25-50M),Yes,8501823.23,6,52509.11,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1006,Khách hàng 1006,TP. Hồ Chí Minh,18-24,Thấp (<10M),Yes,8500000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1647,Khách hàng 1647,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8500000.0,6,102200.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1067,Khách hàng 1067,Hà Nội,18-24,Thấp (<10M),Yes,8475942.46,6,91379.71,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1284,Khách hàng 1284,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8450435.72,6,109752.18,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1038,Khách hàng 1038,Đà Nẵng,35-44,Thấp (<10M),Yes,8444756.62,6,77223.79,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1227,Khách hàng 1227,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8428152.8,6,88240.76,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1882,Khách hàng 1882,Cần Thơ,18-24,Trung bình (10-25M),No,8404597.0,6,141522.99,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1736,Khách hàng 1736,Hà Nội,25-34,Trung bình (10-25M),No,8400000.0,6,160000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1423,Khách hàng 1423,Hà Nội,45+,Thấp (<10M),No,8388156.25,6,62540.78,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1114,Khách hàng 1114,Hà Nội,25-34,Trung bình (10-25M),Yes,8300000.0,6,60000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1788,Khách hàng 1788,Hà Nội,25-34,Thấp (<10M),No,8295578.42,6,103477.89,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1216,Khách hàng 1216,Đà Nẵng,25-34,Trung bình (10-25M),No,8279855.5,6,141999.28,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1161,Khách hàng 1161,Hà Nội,25-34,Trung bình (10-25M),No,8276060.72,6,73380.31,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1932,Khách hàng 1932,Hà Nội,18-24,Trung bình (10-25M),No,8267009.45,6,73335.04,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1653,Khách hàng 1653,Cần Thơ,25-34,Khá (25-50M),No,8264381.83,6,67421.91,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1283,Khách hàng 1283,Bình Dương,35-44,Khá (25-50M),No,8249207.1,6,107346.04,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1434,Khách hàng 1434,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,8238530.57,6,72292.65,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1888,Khách hàng 1888,Đà Nẵng,18-24,Trung bình (10-25M),No,8212392.91,6,85061.96,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1202,Khách hàng 1202,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8203626.81,6,110518.13,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1257,Khách hàng 1257,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,8200000.0,6,101100.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1264,Khách hàng 1264,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8200000.0,6,140000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1861,Khách hàng 1861,Hà Nội,18-24,Thấp (<10M),Yes,8200000.0,6,140000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Lost / Churned Users
+1896,Khách hàng 1896,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,8184391.84,6,50921.96,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1357,Khách hàng 1357,Hà Nội,25-34,Trung bình (10-25M),Yes,8152264.32,6,125761.32,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1159,Khách hàng 1159,Hà Nội,18-24,Thấp (<10M),No,8122559.78,6,115362.8,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1094,Khách hàng 1094,Đà Nẵng,35-44,Trung bình (10-25M),Yes,8051420.52,6,102757.1,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1829,Khách hàng 1829,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,8050983.82,6,127504.92,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1572,Khách hàng 1572,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,8039391.28,6,63696.96,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Lost / Churned Users
+1409,Khách hàng 1409,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8000000.0,6,40000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1449,Khách hàng 1449,Hà Nội,25-34,Thấp (<10M),No,8000000.0,6,81100.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1513,Khách hàng 1513,Hà Nội,25-34,Thấp (<10M),No,8000000.0,6,40000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1548,Khách hàng 1548,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,8000000.0,6,80000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1827,Khách hàng 1827,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,8000000.0,6,80000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1923,Khách hàng 1923,Hà Nội,35-44,Khá (25-50M),No,8000000.0,6,61100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1698,Khách hàng 1698,Hà Nội,18-24,Khá (25-50M),No,7998816.28,6,52494.08,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1427,Khách hàng 1427,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,7979057.89,6,70995.29,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1081,Khách hàng 1081,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,7975412.0,6,126877.06,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1312,Khách hàng 1312,Hà Nội,18-24,Trung bình (10-25M),No,7963443.99,6,83417.22,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1581,Khách hàng 1581,Hà Nội,25-34,Cao (>50M),No,7918848.15,6,108194.24,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1716,Khách hàng 1716,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7917515.25,6,128337.57,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1933,Khách hàng 1933,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,7884516.7,6,86422.58,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1451,Khách hàng 1451,TP. Hồ Chí Minh,18-24,Cao (>50M),No,7867602.99,6,69338.01,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1024,Khách hàng 1024,Hà Nội,18-24,Thấp (<10M),Yes,7831223.38,6,69256.12,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1922,Khách hàng 1922,Hà Nội,25-34,Trung bình (10-25M),No,7821936.43,6,87359.68,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1487,Khách hàng 1487,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,7808134.16,6,65140.67,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1877,Khách hàng 1877,Hà Nội,18-24,Trung bình (10-25M),No,7803807.63,6,69019.04,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1061,Khách hàng 1061,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,7800000.0,6,121100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1313,Khách hàng 1313,Bình Dương,18-24,Trung bình (10-25M),No,7800000.0,6,40000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1642,Khách hàng 1642,Hà Nội,18-24,Thấp (<10M),No,7800000.0,6,140000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1643,Khách hàng 1643,Hà Nội,18-24,Thấp (<10M),No,7800000.0,6,121100.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1176,Khách hàng 1176,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7766564.23,6,101832.82,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1377,Khách hàng 1377,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,7758126.73,6,123790.64,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1972,Khách hàng 1972,Bình Dương,18-24,Thấp (<10M),No,7754871.63,6,66274.36,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1019,Khách hàng 1019,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,7745255.73,6,63726.27,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1127,Khách hàng 1127,Hà Nội,45+,Thấp (<10M),Yes,7734092.04,6,85670.46,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1849,Khách hàng 1849,Đà Nẵng,45+,Khá (25-50M),No,7714310.32,6,48071.55,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1442,Khách hàng 1442,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7712484.87,6,48162.42,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1122,Khách hàng 1122,Bình Dương,18-24,Khá (25-50M),Yes,7710244.15,6,53551.22,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1133,Khách hàng 1133,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,7700000.0,6,140000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1683,Khách hàng 1683,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,7700000.0,6,101100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1853,Khách hàng 1853,Đà Nẵng,25-34,Thấp (<10M),No,7661645.96,6,108308.23,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1213,Khách hàng 1213,Hà Nội,45+,Khá (25-50M),No,7647989.63,6,63239.94,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1564,Khách hàng 1564,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,7611097.71,6,81555.49,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Lost / Churned Users
+1816,Khách hàng 1816,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,7604725.38,6,83023.63,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1393,Khách hàng 1393,TP. Hồ Chí Minh,18-24,Thấp (<10M),Yes,7600000.0,6,140000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1274,Khách hàng 1274,Đà Nẵng,35-44,Trung bình (10-25M),No,7591528.41,6,122957.64,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1734,Khách hàng 1734,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,7530386.65,6,105751.93,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1063,Khách hàng 1063,Đà Nẵng,25-34,Trung bình (10-25M),Yes,7525759.19,6,102628.8,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1204,Khách hàng 1204,Hải Phòng,25-34,Khá (25-50M),No,7523637.74,6,86618.19,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1211,Khách hàng 1211,TP. Hồ Chí Minh,45+,Khá (25-50M),No,7511534.19,6,126057.67,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1282,Khách hàng 1282,Hà Nội,25-34,Trung bình (10-25M),No,7500000.0,6,80000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1463,Khách hàng 1463,Hải Phòng,25-34,Khá (25-50M),No,7500000.0,6,100000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1517,Khách hàng 1517,Hà Nội,25-34,Thấp (<10M),No,7500000.0,6,120000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1527,Khách hàng 1527,Bình Dương,35-44,Khá (25-50M),No,7500000.0,6,100000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1557,Khách hàng 1557,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,7500000.0,6,80000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Lost / Churned Users
+1993,Khách hàng 1993,Đà Nẵng,35-44,Trung bình (10-25M),No,7500000.0,6,81100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1196,Khách hàng 1196,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,7494633.97,6,82473.17,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1573,Khách hàng 1573,Hải Phòng,18-24,Thấp (<10M),Yes,7473025.45,6,66865.13,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Lost / Churned Users
+1771,Khách hàng 1771,Đà Nẵng,18-24,Khá (25-50M),No,7459208.28,6,50796.04,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1931,Khách hàng 1931,Hà Nội,25-34,Thấp (<10M),No,7443053.95,6,66965.27,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1669,Khách hàng 1669,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,7435647.99,6,89678.24,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1812,Khách hàng 1812,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7400000.0,6,81100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1784,Khách hàng 1784,Hà Nội,25-34,Thấp (<10M),No,7396218.89,6,105331.09,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1917,Khách hàng 1917,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,7392824.57,6,65464.12,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1173,Khách hàng 1173,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,7387083.33,6,104035.42,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1218,Khách hàng 1218,Bình Dương,25-34,Khá (25-50M),No,7384505.34,6,85922.53,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1129,Khách hàng 1129,Đà Nẵng,18-24,Thấp (<10M),Yes,7364794.52,6,107173.97,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1012,Khách hàng 1012,Đà Nẵng,18-24,Trung bình (10-25M),Yes,7360276.5,6,86801.38,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1354,Khách hàng 1354,Hải Phòng,25-34,Trung bình (10-25M),Yes,7350000.0,6,100000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1413,Khách hàng 1413,Đà Nẵng,45+,Trung bình (10-25M),No,7343275.14,6,84716.38,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1613,Khách hàng 1613,Hà Nội,25-34,Trung bình (10-25M),No,7335590.38,6,76177.95,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1962,Khách hàng 1962,Đà Nẵng,18-24,Thấp (<10M),No,7314183.02,6,50170.91,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1246,Khách hàng 1246,Hà Nội,25-34,Trung bình (10-25M),No,7306081.31,6,14030.4,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1188,Khách hàng 1188,Hà Nội,45+,Trung bình (10-25M),No,7293613.85,6,33968.07,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1062,Khách hàng 1062,Hà Nội,25-34,Trung bình (10-25M),Yes,7289376.33,6,51446.88,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1604,Khách hàng 1604,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7273382.48,6,87466.91,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1924,Khách hàng 1924,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,7266963.82,6,110584.82,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1087,Khách hàng 1087,Đà Nẵng,35-44,Trung bình (10-25M),Yes,7264471.05,6,63322.36,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1894,Khách hàng 1894,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,7261705.79,6,66808.53,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1936,Khách hàng 1936,Bình Dương,25-34,Trung bình (10-25M),No,7247364.58,6,109236.82,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1091,Khách hàng 1091,Hà Nội,35-44,Trung bình (10-25M),Yes,7246212.63,6,108231.06,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Lost / Churned Users
+1352,Khách hàng 1352,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,7233284.05,6,108416.42,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Lost / Churned Users
+1746,Khách hàng 1746,Bình Dương,25-34,Khá (25-50M),No,7216860.29,6,52184.31,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1401,Khách hàng 1401,Hà Nội,45+,Trung bình (10-25M),No,7214706.97,6,104073.53,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,2,Core Regulars
+1703,Khách hàng 1703,Đà Nẵng,35-44,Thấp (<10M),No,7210321.12,6,86051.61,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1482,Khách hàng 1482,Bình Dương,45+,Trung bình (10-25M),No,7200000.0,6,120000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,2,Core Regulars
+1758,Khách hàng 1758,Đà Nẵng,45+,Trung bình (10-25M),No,7200000.0,6,80000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1786,Khách hàng 1786,Hà Nội,25-34,Khá (25-50M),No,7200000.0,6,2200.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1741,Khách hàng 1741,Hà Nội,25-34,Thấp (<10M),No,7190483.52,6,49552.42,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,2,Unmet Need Seekers
+1162,Khách hàng 1162,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,7179009.18,6,49495.05,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,2,Core Regulars
+1594,Khách hàng 1594,Hải Phòng,18-24,Khá (25-50M),No,7165099.35,6,122825.5,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,2,Core Regulars
+1967,Khách hàng 1967,Hà Nội,18-24,Trung bình (10-25M),No,7123951.49,6,76719.75,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,2,Core Regulars
+1389,Khách hàng 1389,Hải Phòng,18-24,Khá (25-50M),Yes,7108063.26,6,73040.31,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1153,Khách hàng 1153,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,7092757.93,6,6063.79,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1071,Khách hàng 1071,Đà Nẵng,18-24,Khá (25-50M),Yes,7088567.92,6,104442.84,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1576,Khách hàng 1576,Hà Nội,45+,Trung bình (10-25M),Yes,7078136.9,6,37890.68,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Lost / Churned Users
+1914,Khách hàng 1914,Hà Nội,25-34,Trung bình (10-25M),No,7056321.2,6,65781.61,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1277,Khách hàng 1277,Bình Dương,18-24,Trung bình (10-25M),No,7050000.0,6,40000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1454,Khách hàng 1454,Hà Nội,25-34,Trung bình (10-25M),No,7024025.35,6,49720.13,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1823,Khách hàng 1823,Hà Nội,18-24,Trung bình (10-25M),No,7016235.28,6,46581.18,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1851,Khách hàng 1851,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,7003140.83,6,9765.7,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1289,Khách hàng 1289,Hà Nội,45+,Khá (25-50M),No,7000000.0,6,62200.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1747,Khách hàng 1747,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,7000000.0,6,61100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1981,Khách hàng 1981,Cần Thơ,18-24,Khá (25-50M),No,7000000.0,6,101100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1042,Khách hàng 1042,Hà Nội,18-24,Khá (25-50M),Yes,6994611.82,6,87223.06,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1097,Khách hàng 1097,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,6986922.67,6,120934.61,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1272,Khách hàng 1272,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,6982454.13,6,47162.27,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1143,Khách hàng 1143,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,6973991.59,6,48469.96,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1498,Khách hàng 1498,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,6973907.43,6,46369.54,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1304,Khách hàng 1304,Hà Nội,25-34,Khá (25-50M),No,6962824.94,6,74814.12,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1057,Khách hàng 1057,TP. Hồ Chí Minh,18-24,Khá (25-50M),Yes,6953160.92,6,107015.8,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1167,Khách hàng 1167,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,6945697.3,6,122478.49,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1722,Khách hàng 1722,Hà Nội,25-34,Khá (25-50M),No,6931838.23,6,64259.19,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1446,Khách hàng 1446,Hà Nội,25-34,Thấp (<10M),No,6924439.03,6,66322.2,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1526,Khách hàng 1526,Bình Dương,18-24,Trung bình (10-25M),No,6912751.37,6,45663.76,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1412,Khách hàng 1412,Bình Dương,25-34,Trung bình (10-25M),No,6909923.51,6,47049.62,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1158,Khách hàng 1158,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6905416.01,6,107777.08,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1373,Khách hàng 1373,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,6900000.0,6,80000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1131,Khách hàng 1131,Bình Dương,25-34,Trung bình (10-25M),Yes,6889101.32,6,83045.51,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1238,Khách hàng 1238,Cần Thơ,35-44,Trung bình (10-25M),No,6885090.9,6,71375.46,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1667,Khách hàng 1667,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,6876707.24,6,87983.54,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1428,Khách hàng 1428,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,6854438.36,6,106772.19,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1558,Khách hàng 1558,Bình Dương,35-44,Thấp (<10M),Yes,6846312.78,6,103981.56,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Lost / Churned Users
+1307,Khách hàng 1307,Đà Nẵng,35-44,Trung bình (10-25M),No,6846188.1,6,86230.94,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1757,Khách hàng 1757,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,6833484.31,6,70167.42,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1846,Khách hàng 1846,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,6827354.78,6,103886.77,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1421,Khách hàng 1421,Hà Nội,18-24,Thấp (<10M),No,6816565.81,6,86582.83,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1474,Khách hàng 1474,Hà Nội,25-34,Khá (25-50M),No,6800000.0,6,41100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1948,Khách hàng 1948,Hải Phòng,25-34,Trung bình (10-25M),No,6800000.0,6,100000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1197,Khách hàng 1197,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,6795332.74,6,35076.66,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1132,Khách hàng 1132,Hà Nội,18-24,Trung bình (10-25M),Yes,6788175.43,6,67440.87,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1084,Khách hàng 1084,Hà Nội,35-44,Trung bình (10-25M),Yes,6778498.73,6,106892.49,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1299,Khách hàng 1299,TP. Hồ Chí Minh,18-24,Cao (>50M),No,6773607.68,6,43368.04,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1929,Khách hàng 1929,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6771413.0,6,91107.07,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1553,Khách hàng 1553,Hải Phòng,18-24,Trung bình (10-25M),Yes,6768431.23,6,82442.16,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Lost / Churned Users
+1111,Khách hàng 1111,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,6753565.14,6,83767.83,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1314,Khách hàng 1314,Hà Nội,18-24,Trung bình (10-25M),No,6750329.81,6,72251.65,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1367,Khách hàng 1367,TP. Hồ Chí Minh,45+,Khá (25-50M),Yes,6750000.0,6,100000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1659,Khách hàng 1659,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6743980.41,6,89719.9,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1919,Khách hàng 1919,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,6743053.12,6,30915.27,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1182,Khách hàng 1182,Hà Nội,18-24,Thấp (<10M),No,6700000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1982,Khách hàng 1982,Đà Nẵng,25-34,Trung bình (10-25M),No,6675411.09,6,67477.06,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1399,Khách hàng 1399,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,6671303.6,6,65856.52,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1748,Khách hàng 1748,Đà Nẵng,25-34,Khá (25-50M),No,6670445.48,6,5352.23,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1839,Khách hàng 1839,Hà Nội,25-34,Trung bình (10-25M),No,6669491.39,6,71947.46,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1301,Khách hàng 1301,Hải Phòng,18-24,Trung bình (10-25M),No,6652060.85,6,30760.31,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1706,Khách hàng 1706,Hà Nội,25-34,Trung bình (10-25M),No,6651553.99,6,65857.77,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1601,Khách hàng 1601,TP. Hồ Chí Minh,45+,Thấp (<10M),No,6648857.32,6,71844.29,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1766,Khách hàng 1766,Đà Nẵng,25-34,Trung bình (10-25M),No,6646646.35,6,86583.23,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1002,Khách hàng 1002,TP. Hồ Chí Minh,35-44,Thấp (<10M),Yes,6635055.24,6,14175.27,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1987,Khách hàng 1987,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6631089.7,6,62655.45,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1089,Khách hàng 1089,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,6616118.69,6,68680.59,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1763,Khách hàng 1763,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6605424.16,6,88377.12,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1092,Khách hàng 1092,TP. Hồ Chí Minh,45+,Thấp (<10M),Yes,6600000.0,6,120000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1719,Khách hàng 1719,Đà Nẵng,18-24,Trung bình (10-25M),No,6600000.0,6,60000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1726,Khách hàng 1726,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,6600000.0,6,100000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1809,Khách hàng 1809,Hà Nội,25-34,Trung bình (10-25M),No,6600000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1822,Khách hàng 1822,Hà Nội,45+,Cao (>50M),No,6600000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1954,Khách hàng 1954,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6600000.0,6,60000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1154,Khách hàng 1154,Đà Nẵng,25-34,Khá (25-50M),No,6589376.72,6,47446.88,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1762,Khách hàng 1762,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6586234.66,6,56431.17,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1321,Khách hàng 1321,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,6568817.32,6,101844.09,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1374,Khách hàng 1374,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,6568606.26,6,63943.03,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1292,Khách hàng 1292,Hà Nội,18-24,Khá (25-50M),No,6568053.36,6,67940.27,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1538,Khách hàng 1538,Hà Nội,25-34,Thấp (<10M),No,6566090.67,6,10330.46,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1341,Khách hàng 1341,Hà Nội,45+,Khá (25-50M),No,6562766.01,6,9313.83,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1138,Khách hàng 1138,Hải Phòng,25-34,Trung bình (10-25M),No,6556687.94,6,72283.44,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1871,Khách hàng 1871,Bình Dương,18-24,Trung bình (10-25M),No,6552009.58,6,89760.05,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1016,Khách hàng 1016,TP. Hồ Chí Minh,18-24,Khá (25-50M),Yes,6550000.0,6,61100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1181,Khách hàng 1181,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6550000.0,6,80000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1957,Khách hàng 1957,Hải Phòng,18-24,Trung bình (10-25M),No,6518942.31,6,31594.71,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1069,Khách hàng 1069,Hải Phòng,18-24,Trung bình (10-25M),Yes,6501813.54,6,67609.07,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1867,Khách hàng 1867,Hà Nội,18-24,Thấp (<10M),No,6500000.0,6,100000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1886,Khách hàng 1886,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,6500000.0,6,80000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1699,Khách hàng 1699,Hà Nội,45+,Khá (25-50M),No,6495981.49,6,86979.91,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1156,Khách hàng 1156,Đà Nẵng,45+,Trung bình (10-25M),No,6482265.97,6,9911.33,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1424,Khách hàng 1424,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6473135.92,6,46965.68,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1664,Khách hàng 1664,Cần Thơ,35-44,Thấp (<10M),No,6460908.29,6,84804.54,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1979,Khách hàng 1979,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,6446521.31,6,101732.61,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1686,Khách hàng 1686,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,6437682.85,6,69188.41,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1447,Khách hàng 1447,Hà Nội,35-44,Khá (25-50M),No,6432530.32,6,69662.65,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1946,Khách hàng 1946,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6411968.5,6,26059.84,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1053,Khách hàng 1053,Hà Nội,25-34,Thấp (<10M),Yes,6400000.0,6,120000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1048,Khách hàng 1048,Hà Nội,18-24,Thấp (<10M),Yes,6392873.8,6,6964.37,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1862,Khách hàng 1862,Hà Nội,18-24,Thấp (<10M),Yes,6382734.37,6,51613.67,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Lost / Churned Users
+1568,Khách hàng 1568,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,6369328.3,6,76596.64,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Lost / Churned Users
+1107,Khách hàng 1107,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,6350000.0,6,81100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1247,Khách hàng 1247,Hà Nội,45+,Thấp (<10M),No,6346342.09,6,8731.71,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1918,Khách hàng 1918,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6319559.33,6,48597.79,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1857,Khách hàng 1857,Bình Dương,25-34,Khá (25-50M),No,6317944.28,6,72089.73,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1001,Khách hàng 1001,Hà Nội,25-34,Thấp (<10M),Yes,6298586.69,6,7692.93,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1881,Khách hàng 1881,Hà Nội,18-24,Trung bình (10-25M),No,6291379.64,6,88456.89,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1093,Khách hàng 1093,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,6290148.23,6,65700.74,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1248,Khách hàng 1248,Cần Thơ,35-44,Khá (25-50M),No,6285974.3,6,70029.87,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1779,Khách hàng 1779,TP. Hồ Chí Minh,45+,Thấp (<10M),No,6284578.45,6,53922.89,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1433,Khách hàng 1433,Hà Nội,25-34,Thấp (<10M),No,6261211.66,6,7056.06,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1942,Khách hàng 1942,Hà Nội,18-24,Thấp (<10M),No,6247360.6,6,72336.8,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1844,Khách hàng 1844,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,6230075.01,6,44750.38,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1828,Khách hàng 1828,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6225206.13,6,65626.03,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1584,Khách hàng 1584,Hà Nội,25-34,Khá (25-50M),No,6221356.24,6,43606.78,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1436,Khách hàng 1436,Bình Dương,18-24,Khá (25-50M),No,6213488.81,6,3067.44,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1727,Khách hàng 1727,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6200000.0,6,101100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1824,Khách hàng 1824,Cần Thơ,18-24,Khá (25-50M),No,6200000.0,6,100000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1319,Khách hàng 1319,Hà Nội,35-44,Trung bình (10-25M),No,6188172.68,6,60690.86,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1944,Khách hàng 1944,Đà Nẵng,18-24,Trung bình (10-25M),No,6184293.68,6,28121.47,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1892,Khách hàng 1892,Hải Phòng,18-24,Trung bình (10-25M),No,6180823.15,6,9404.12,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1574,Khách hàng 1574,Cần Thơ,18-24,Cao (>50M),Yes,6176564.06,6,65882.82,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Lost / Churned Users
+1681,Khách hàng 1681,Hải Phòng,35-44,Trung bình (10-25M),Yes,6153674.02,6,64268.37,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1224,Khách hàng 1224,Đà Nẵng,25-34,Thấp (<10M),No,6143686.24,6,43218.43,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1051,Khách hàng 1051,Hải Phòng,25-34,Khá (25-50M),Yes,6110269.71,6,70301.35,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1011,Khách hàng 1011,Hải Phòng,35-44,Trung bình (10-25M),Yes,6100000.0,6,1100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1306,Khách hàng 1306,TP. Hồ Chí Minh,45+,Thấp (<10M),No,6100000.0,6,60000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1864,Khách hàng 1864,Hà Nội,35-44,Thấp (<10M),Yes,6100000.0,6,1100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Lost / Churned Users
+1776,Khách hàng 1776,Hà Nội,18-24,Trung bình (10-25M),No,6096534.18,6,69982.66,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1459,Khách hàng 1459,Cần Thơ,18-24,Khá (25-50M),No,6089718.22,6,90198.59,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1768,Khách hàng 1768,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,6085496.14,6,82527.48,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1242,Khách hàng 1242,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6083719.96,6,68518.6,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1859,Khách hàng 1859,Cần Thơ,18-24,Trung bình (10-25M),No,6070771.73,6,70103.86,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1419,Khách hàng 1419,Hà Nội,25-34,Trung bình (10-25M),No,6065344.14,6,26426.72,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1444,Khách hàng 1444,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,6058975.61,6,67044.88,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1453,Khách hàng 1453,Cần Thơ,25-34,Thấp (<10M),No,6057288.0,6,71286.44,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1938,Khách hàng 1938,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6050000.0,6,60000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1964,Khách hàng 1964,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6028261.33,6,81641.31,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1978,Khách hàng 1978,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,6020860.47,6,103604.3,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1009,Khách hàng 1009,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,6012772.41,6,51163.86,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1032,Khách hàng 1032,Cần Thơ,35-44,Trung bình (10-25M),Yes,6000000.0,6,60000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1214,Khách hàng 1214,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,6000000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1499,Khách hàng 1499,Hà Nội,25-34,Thấp (<10M),No,6000000.0,6,20000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1701,Khách hàng 1701,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,6000000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1052,Khách hàng 1052,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,5994484.25,6,7472.42,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1311,Khách hàng 1311,Hà Nội,18-24,Trung bình (10-25M),No,5988794.47,6,46943.97,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1099,Khách hàng 1099,Hà Nội,18-24,Trung bình (10-25M),Yes,5985931.91,6,66429.66,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1858,Khách hàng 1858,Hải Phòng,25-34,Trung bình (10-25M),No,5950000.0,6,100000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1036,Khách hàng 1036,Cần Thơ,35-44,Thấp (<10M),Yes,5948905.33,6,52244.53,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1783,Khách hàng 1783,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5947264.93,6,5736.32,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1617,Khách hàng 1617,Cần Thơ,35-44,Khá (25-50M),No,5945797.11,6,68328.98,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1968,Khách hàng 1968,Hà Nội,45+,Trung bình (10-25M),No,5931953.96,6,26159.77,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1416,Khách hàng 1416,Hải Phòng,18-24,Cao (>50M),No,5928545.7,6,41142.73,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1792,Khách hàng 1792,Hà Nội,35-44,Khá (25-50M),No,5918321.88,6,69591.61,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1316,Khách hàng 1316,Bình Dương,18-24,Cao (>50M),No,5902423.38,6,66512.12,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1794,Khách hàng 1794,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,5902205.68,6,82011.03,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1479,Khách hàng 1479,Hà Nội,25-34,Khá (25-50M),No,5900000.0,6,60000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1934,Khách hàng 1934,Hà Nội,25-34,Trung bình (10-25M),No,5898045.45,6,24490.23,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1912,Khách hàng 1912,Hà Nội,35-44,Trung bình (10-25M),No,5891766.13,6,73958.83,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1303,Khách hàng 1303,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,5883592.94,6,63917.96,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1959,Khách hàng 1959,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,5865319.35,6,44326.59,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1668,Khách hàng 1668,Cần Thơ,25-34,Trung bình (10-25M),No,5850000.0,6,60000.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1346,Khách hàng 1346,Hà Nội,18-24,Khá (25-50M),No,5835923.24,6,63429.62,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1263,Khách hàng 1263,Hà Nội,25-34,Trung bình (10-25M),No,5834772.3,6,52273.86,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1113,Khách hàng 1113,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,5829559.49,6,63347.8,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1836,Khách hàng 1836,Hà Nội,25-34,Thấp (<10M),No,5822084.62,6,69710.43,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1467,Khách hàng 1467,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,5813678.06,6,11068.39,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1509,Khách hàng 1509,Hà Nội,25-34,Thấp (<10M),No,5803222.36,6,14616.11,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1971,Khách hàng 1971,Đà Nẵng,45+,Trung bình (10-25M),No,5801337.71,6,45506.68,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1999,Khách hàng 1999,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5801218.25,6,7106.09,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1329,Khách hàng 1329,Đà Nẵng,18-24,Trung bình (10-25M),No,5800765.43,6,60753.83,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1017,Khách hàng 1017,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,5800000.0,6,20000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1998,Khách hàng 1998,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5800000.0,6,41100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1837,Khách hàng 1837,Hà Nội,18-24,Khá (25-50M),No,5765969.29,6,13829.85,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1732,Khách hàng 1732,Hải Phòng,18-24,Thấp (<10M),No,5727663.01,6,27238.32,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1738,Khách hàng 1738,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5719766.47,6,48098.83,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1781,Khách hàng 1781,Đà Nẵng,25-34,Thấp (<10M),No,5708514.98,6,12142.57,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,3,Unmet Need Seekers
+1462,Khách hàng 1462,Cần Thơ,18-24,Trung bình (10-25M),No,5705658.0,6,55028.29,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1201,Khách hàng 1201,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,5704306.64,6,21021.53,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1049,Khách hàng 1049,Hà Nội,25-34,Trung bình (10-25M),Yes,5700000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1484,Khách hàng 1484,Hà Nội,25-34,Trung bình (10-25M),No,5700000.0,6,62200.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1889,Khách hàng 1889,Cần Thơ,18-24,Trung bình (10-25M),No,5700000.0,6,40000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1378,Khách hàng 1378,Hà Nội,25-34,Trung bình (10-25M),Yes,5697851.82,6,83489.26,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1626,Khách hàng 1626,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5689971.89,6,10949.86,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1371,Khách hàng 1371,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,5681387.58,6,13156.94,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1217,Khách hàng 1217,Đà Nẵng,35-44,Trung bình (10-25M),No,5681378.9,6,47406.89,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1116,Khách hàng 1116,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,5674847.29,6,67874.23,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1422,Khách hàng 1422,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,5656246.01,6,12281.23,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1586,Khách hàng 1586,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,5655480.37,6,66777.4,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1186,Khách hàng 1186,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5646533.24,6,85732.67,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1353,Khách hàng 1353,Hà Nội,25-34,Thấp (<10M),Yes,5643104.57,6,28315.52,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1947,Khách hàng 1947,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5639564.83,6,30197.82,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1259,Khách hàng 1259,Hà Nội,45+,Trung bình (10-25M),No,5631880.35,6,15659.4,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1212,Khách hàng 1212,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,5630905.15,6,55154.52,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1394,Khách hàng 1394,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,5625285.76,6,13126.43,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1611,Khách hàng 1611,Hà Nội,18-24,Trung bình (10-25M),No,5603351.91,6,28866.76,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,3,Core Regulars
+1369,Khách hàng 1369,Đà Nẵng,18-24,Trung bình (10-25M),Yes,5602952.02,6,82014.76,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Lost / Churned Users
+1252,Khách hàng 1252,Hải Phòng,25-34,Trung bình (10-25M),No,5601943.27,6,87259.72,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1102,Khách hàng 1102,Hà Nội,25-34,Khá (25-50M),Yes,5601696.02,6,41508.48,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1152,Khách hàng 1152,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5600000.0,6,1100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1331,Khách hàng 1331,Hải Phòng,18-24,Trung bình (10-25M),No,5600000.0,6,61100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1491,Khách hàng 1491,Đà Nẵng,25-34,Trung bình (10-25M),No,5600000.0,6,60000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,3,Core Regulars
+1268,Khách hàng 1268,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5567361.24,6,48686.8,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,3,Core Regulars
+1908,Khách hàng 1908,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,5562477.01,6,69812.38,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,3,Core Regulars
+1043,Khách hàng 1043,Hà Nội,25-34,Trung bình (10-25M),Yes,5560102.6,6,48800.51,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Lost / Churned Users
+1166,Khách hàng 1166,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,5557002.97,6,85785.01,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1191,Khách hàng 1191,Bình Dương,25-34,Trung bình (10-25M),No,5546861.84,6,48734.3,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,3,Core Regulars
+1469,Khách hàng 1469,Hà Nội,25-34,Khá (25-50M),No,5526789.71,6,7133.95,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1898,Khách hàng 1898,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,5518219.65,6,37091.1,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1104,Khách hàng 1104,Hà Nội,25-34,Thấp (<10M),Yes,5500000.0,6,21100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1139,Khách hàng 1139,Hà Nội,18-24,Khá (25-50M),No,5500000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1368,Khách hàng 1368,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,5497151.1,6,66085.76,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1241,Khách hàng 1241,Bình Dương,18-24,Trung bình (10-25M),No,5482109.61,6,22410.55,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1657,Khách hàng 1657,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5471409.7,6,45457.05,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1426,Khách hàng 1426,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5465741.47,6,46328.71,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1704,Khách hàng 1704,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5453450.85,6,47867.26,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1819,Khách hàng 1819,Hà Nội,18-24,Trung bình (10-25M),No,5451892.95,6,7259.46,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1458,Khách hàng 1458,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,5445435.29,6,66977.18,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1994,Khách hàng 1994,Cần Thơ,18-24,Trung bình (10-25M),No,5430666.65,6,35653.33,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1103,Khách hàng 1103,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,5405227.91,6,16026.14,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1414,Khách hàng 1414,Bình Dương,25-34,Khá (25-50M),No,5402647.14,6,42013.23,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1802,Khách hàng 1802,Hà Nội,25-34,Khá (25-50M),No,5400000.0,6,80000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1901,Khách hàng 1901,Hà Nội,25-34,Trung bình (10-25M),No,5400000.0,6,1100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1983,Khách hàng 1983,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5399579.3,6,7847.9,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1697,Khách hàng 1697,Hải Phòng,25-34,Khá (25-50M),No,5385046.36,6,54425.23,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1387,Khách hàng 1387,Hà Nội,35-44,Trung bình (10-25M),Yes,5384465.19,6,8422.32,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1751,Khách hàng 1751,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,5382663.92,6,26013.32,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1868,Khách hàng 1868,Hà Nội,18-24,Trung bình (10-25M),No,5378050.08,6,67890.25,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1237,Khách hàng 1237,Đà Nẵng,25-34,Khá (25-50M),No,5367051.48,6,46835.26,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1174,Khách hàng 1174,Bình Dương,18-24,Cao (>50M),No,5363413.72,6,3917.07,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1733,Khách hàng 1733,Hà Nội,45+,Trung bình (10-25M),No,5357001.34,6,4035.01,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1151,Khách hàng 1151,Hà Nội,25-34,Trung bình (10-25M),No,5342153.68,6,48210.77,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1571,Khách hàng 1571,Hải Phòng,18-24,Thấp (<10M),Yes,5339963.78,6,51799.82,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Lost / Churned Users
+1323,Khách hàng 1323,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5337975.68,6,3689.88,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1044,Khách hàng 1044,Cần Thơ,35-44,Thấp (<10M),Yes,5331757.02,6,51158.78,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1712,Khách hàng 1712,Hà Nội,45+,Thấp (<10M),No,5326503.59,6,26132.51,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1379,Khách hàng 1379,Bình Dương,35-44,Trung bình (10-25M),Yes,5321322.79,6,41106.61,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1848,Khách hàng 1848,Cần Thơ,25-34,Khá (25-50M),No,5315629.57,6,67578.15,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1112,Khách hàng 1112,Hà Nội,18-24,Thấp (<10M),Yes,5311830.76,6,50059.16,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1361,Khách hàng 1361,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,5300000.0,6,61100.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1793,Khách hàng 1793,Đà Nẵng,18-24,Trung bình (10-25M),No,5300000.0,6,41100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1638,Khách hàng 1638,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,5289179.19,6,46445.9,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1588,Khách hàng 1588,Hà Nội,35-44,Thấp (<10M),No,5286981.97,6,23934.92,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1973,Khách hàng 1973,Hà Nội,18-24,Khá (25-50M),No,5283286.85,6,29416.43,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1587,Khách hàng 1587,Hải Phòng,25-34,Trung bình (10-25M),No,5274463.69,6,63872.32,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1599,Khách hàng 1599,Hà Nội,18-24,Khá (25-50M),No,5270636.85,6,4453.18,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1013,Khách hàng 1013,Cần Thơ,25-34,Trung bình (10-25M),Yes,5267237.75,6,3586.19,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1337,Khách hàng 1337,Cần Thơ,25-34,Trung bình (10-25M),No,5256348.84,6,46281.74,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1106,Khách hàng 1106,Bình Dương,25-34,Khá (25-50M),Yes,5250000.0,6,100000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1847,Khách hàng 1847,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,5247315.31,6,17236.58,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1974,Khách hàng 1974,Bình Dương,18-24,Trung bình (10-25M),No,5245155.01,6,42725.78,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1008,Khách hàng 1008,TP. Hồ Chí Minh,25-34,Cao (>50M),Yes,5237900.47,6,6789.5,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1951,Khách hàng 1951,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,5214643.85,6,63573.22,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1452,Khách hàng 1452,Đà Nẵng,25-34,Khá (25-50M),No,5209719.41,6,39048.59,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1164,Khách hàng 1164,Hà Nội,18-24,Trung bình (10-25M),No,5207417.72,6,50637.09,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1756,Khách hàng 1756,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5200000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1834,Khách hàng 1834,Đà Nẵng,25-34,Trung bình (10-25M),No,5200000.0,6,1100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1333,Khách hàng 1333,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,5191128.49,6,4955.64,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1502,Khách hàng 1502,Hà Nội,25-34,Thấp (<10M),No,5190274.71,6,32051.38,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1512,Khách hàng 1512,Hà Nội,18-24,Thấp (<10M),No,5189480.37,6,26697.4,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1286,Khách hàng 1286,Hà Nội,18-24,Trung bình (10-25M),No,5163243.83,6,13016.22,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1863,Khách hàng 1863,Cần Thơ,25-34,Trung bình (10-25M),Yes,5160002.17,6,20800.01,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Lost / Churned Users
+1531,Khách hàng 1531,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,5158211.31,6,14391.06,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1631,Khách hàng 1631,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,5150000.0,6,60000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1622,Khách hàng 1622,Hải Phòng,45+,Trung bình (10-25M),No,5144585.62,6,6722.92,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1178,Khách hàng 1178,Hà Nội,25-34,Trung bình (10-25M),No,5139643.17,6,19298.22,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1678,Khách hàng 1678,Hà Nội,35-44,Khá (25-50M),No,5132130.82,6,23260.65,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1168,Khách hàng 1168,Hà Nội,35-44,Trung bình (10-25M),No,5115272.81,6,55576.36,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1607,Khách hàng 1607,Hải Phòng,25-34,Thấp (<10M),No,5109843.74,6,66549.22,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1169,Khách hàng 1169,Hà Nội,18-24,Trung bình (10-25M),No,5100000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1221,Khách hàng 1221,Hà Nội,18-24,Trung bình (10-25M),No,5100000.0,6,41100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1598,Khách hàng 1598,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,5100000.0,6,41100.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1618,Khách hàng 1618,Hà Nội,25-34,Thấp (<10M),No,5100000.0,6,1100.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1406,Khách hàng 1406,Cần Thơ,18-24,Trung bình (10-25M),No,5093854.34,6,23469.27,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1976,Khách hàng 1976,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,5081303.93,6,15406.51,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1291,Khách hàng 1291,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,5078518.29,6,64892.59,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1663,Khách hàng 1663,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,5073522.0,6,22367.61,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1007,Khách hàng 1007,Hà Nội,18-24,Khá (25-50M),Yes,5068757.2,6,49943.79,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1199,Khách hàng 1199,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,5068640.25,6,35343.2,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1582,Khách hàng 1582,Đà Nẵng,18-24,Thấp (<10M),No,5060412.67,6,63302.06,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1801,Khách hàng 1801,TP. Hồ Chí Minh,35-44,Khá (25-50M),No,5055702.95,6,5278.51,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1117,Khách hàng 1117,TP. Hồ Chí Minh,35-44,Thấp (<10M),Yes,5052971.25,6,61764.86,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1271,Khách hàng 1271,Bình Dương,25-34,Thấp (<10M),No,5045404.15,6,48227.02,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1633,Khách hàng 1633,Hà Nội,25-34,Trung bình (10-25M),No,5043910.56,6,42219.55,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1813,Khách hàng 1813,Hà Nội,25-34,Khá (25-50M),No,5043308.76,6,83466.54,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1108,Khách hàng 1108,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,5039470.5,6,13947.36,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1628,Khách hàng 1628,Hà Nội,25-34,Khá (25-50M),No,5020172.74,6,49850.86,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1579,Khách hàng 1579,Hải Phòng,35-44,Trung bình (10-25M),No,5011202.65,6,9656.02,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1356,Khách hàng 1356,Hà Nội,18-24,Trung bình (10-25M),Yes,5010930.42,6,65554.65,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1941,Khách hàng 1941,Hà Nội,18-24,Trung bình (10-25M),No,5001031.13,6,8505.16,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1189,Khách hàng 1189,Hà Nội,25-34,Trung bình (10-25M),No,5000000.0,6,61100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1787,Khách hàng 1787,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,5000000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1692,Khách hàng 1692,Hà Nội,18-24,Trung bình (10-25M),No,4987309.71,6,4436.55,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1481,Khách hàng 1481,Hà Nội,45+,Thấp (<10M),No,4984644.28,6,31923.22,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1717,Khách hàng 1717,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4971309.51,6,13856.55,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1913,Khách hàng 1913,Hà Nội,18-24,Trung bình (10-25M),No,4963737.22,6,42918.69,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1079,Khách hàng 1079,TP. Hồ Chí Minh,45+,Khá (25-50M),Yes,4962091.42,6,24410.46,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1988,Khách hàng 1988,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4958721.1,6,20793.61,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1928,Khách hàng 1928,Hà Nội,18-24,Trung bình (10-25M),No,4950000.0,6,80000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1778,Khách hàng 1778,Hà Nội,18-24,Khá (25-50M),No,4947590.14,6,65487.96,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1876,Khách hàng 1876,Bình Dương,25-34,Trung bình (10-25M),No,4946577.88,6,46732.89,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1267,Khách hàng 1267,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,4944480.46,6,22822.4,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1804,Khách hàng 1804,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4942806.17,6,32814.04,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1511,Khách hàng 1511,TP. Hồ Chí Minh,45+,Khá (25-50M),No,4916047.12,6,26330.24,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1866,Khách hàng 1866,Hà Nội,25-34,Trung bình (10-25M),No,4908566.61,6,64042.83,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1956,Khách hàng 1956,Hà Nội,25-34,Thấp (<10M),No,4897631.57,6,15988.15,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1066,Khách hàng 1066,Hà Nội,25-34,Khá (25-50M),Yes,4892977.93,6,67464.89,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1742,Khách hàng 1742,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4882547.28,6,61162.74,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1022,Khách hàng 1022,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4881367.42,6,28406.84,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1332,Khách hàng 1332,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4876869.23,6,24984.35,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1552,Khách hàng 1552,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4868825.07,6,20844.13,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Lost / Churned Users
+1619,Khách hàng 1619,Hà Nội,25-34,Thấp (<10M),No,4868290.82,6,64841.45,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1798,Khách hàng 1798,Hà Nội,35-44,Trung bình (10-25M),No,4858795.11,6,17793.98,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1992,Khách hàng 1992,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4849404.77,6,7847.02,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1128,Khách hàng 1128,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,4848588.48,6,23742.94,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1254,Khách hàng 1254,Cần Thơ,18-24,Khá (25-50M),No,4848062.7,6,6490.32,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1608,Khách hàng 1608,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4846535.95,6,64082.68,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1497,Khách hàng 1497,Đà Nẵng,25-34,Trung bình (10-25M),No,4840937.7,6,65454.69,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1789,Khách hàng 1789,Đà Nẵng,25-34,Thấp (<10M),No,4840510.25,6,63202.55,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1518,Khách hàng 1518,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4833937.02,6,63669.68,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1504,Khách hàng 1504,Hà Nội,35-44,Thấp (<10M),No,4831142.03,6,45905.71,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1058,Khách hàng 1058,Bình Dương,35-44,Trung bình (10-25M),Yes,4804986.87,6,66274.94,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1471,Khách hàng 1471,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,4800000.0,6,20000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1826,Khách hàng 1826,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4799815.43,6,50999.08,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1566,Khách hàng 1566,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,4795575.38,6,6577.88,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Lost / Churned Users
+1966,Khách hàng 1966,Đà Nẵng,25-34,Trung bình (10-25M),No,4791723.61,6,50208.62,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1743,Khách hàng 1743,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4781898.55,6,41409.49,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1902,Khách hàng 1902,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4774700.66,6,13373.5,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1621,Khách hàng 1621,Hà Nội,25-34,Khá (25-50M),No,4764124.04,6,22420.62,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1842,Khách hàng 1842,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4762318.58,6,10011.6,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1769,Khách hàng 1769,Hà Nội,35-44,Cao (>50M),No,4760509.57,6,27302.55,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1183,Khách hàng 1183,Hà Nội,25-34,Thấp (<10M),No,4754943.96,6,44224.72,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1364,Khách hàng 1364,Đà Nẵng,25-34,Trung bình (10-25M),Yes,4753588.93,6,9867.94,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1519,Khách hàng 1519,Hà Nội,35-44,Khá (25-50M),No,4750000.0,6,1100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1752,Khách hàng 1752,Hà Nội,25-34,Trung bình (10-25M),No,4745159.02,6,10975.8,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1921,Khách hàng 1921,Hà Nội,18-24,Trung bình (10-25M),No,4731213.93,6,60906.07,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1146,Khách hàng 1146,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4731163.0,6,5655.82,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1064,Khách hàng 1064,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,4730329.6,6,41401.65,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1689,Khách hàng 1689,Hà Nội,25-34,Trung bình (10-25M),No,4725361.29,6,4476.81,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1634,Khách hàng 1634,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4724380.88,6,47221.9,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1086,Khách hàng 1086,Hà Nội,25-34,Trung bình (10-25M),Yes,4711573.38,6,12157.87,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1068,Khách hàng 1068,TP. Hồ Chí Minh,45+,Thấp (<10M),Yes,4700000.0,6,60000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1567,Khách hàng 1567,TP. Hồ Chí Minh,18-24,Cao (>50M),Yes,4700000.0,6,60000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Lost / Churned Users
+1808,Khách hàng 1808,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4695976.31,6,12579.88,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1296,Khách hàng 1296,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4676169.78,6,10630.85,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1342,Khách hàng 1342,Hà Nội,25-34,Trung bình (10-25M),No,4674031.56,6,62370.16,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1243,Khách hàng 1243,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,4671840.63,6,26609.2,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1177,Khách hàng 1177,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,4667339.68,6,49336.7,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1592,Khách hàng 1592,Hà Nội,25-34,Trung bình (10-25M),No,4650000.0,6,20000.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1711,Khách hàng 1711,Hà Nội,45+,Khá (25-50M),No,4650000.0,6,20000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1754,Khách hàng 1754,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4643333.57,6,14316.67,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1688,Khách hàng 1688,Hà Nội,18-24,Thấp (<10M),No,4634900.31,6,29674.51,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1991,Khách hàng 1991,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4629500.75,6,44147.51,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1039,Khách hàng 1039,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4629487.53,6,11397.44,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1528,Khách hàng 1528,Hà Nội,35-44,Thấp (<10M),No,4628446.69,6,22642.23,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1623,Khách hàng 1623,Hà Nội,25-34,Thấp (<10M),No,4618213.43,6,5191.07,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1144,Khách hàng 1144,TP. Hồ Chí Minh,18-24,Cao (>50M),No,4604501.57,6,5022.51,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1026,Khách hàng 1026,Hà Nội,25-34,Trung bình (10-25M),Yes,4600000.0,6,2200.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1028,Khách hàng 1028,Hà Nội,18-24,Khá (25-50M),Yes,4600000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1489,Khách hàng 1489,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4600000.0,6,41100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1737,Khách hàng 1737,Hải Phòng,25-34,Trung bình (10-25M),No,4600000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1041,Khách hàng 1041,Hà Nội,18-24,Trung bình (10-25M),Yes,4598874.33,6,47494.37,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1677,Khách hàng 1677,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4590622.24,6,43453.11,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1261,Khách hàng 1261,Hà Nội,25-34,Trung bình (10-25M),No,4579522.08,6,6997.61,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1328,Khách hàng 1328,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4575805.96,6,22479.03,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1363,Khách hàng 1363,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,4571819.86,6,9359.1,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1744,Khách hàng 1744,Hà Nội,45+,Trung bình (10-25M),No,4566736.29,6,28933.68,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1359,Khách hàng 1359,Đà Nẵng,25-34,Khá (25-50M),Yes,4563744.39,6,22568.72,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1193,Khách hàng 1193,Đà Nẵng,18-24,Thấp (<10M),No,4552563.62,6,15262.82,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1078,Khách hàng 1078,Hà Nội,25-34,Trung bình (10-25M),Yes,4550000.0,6,41100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1233,Khách hàng 1233,Hà Nội,45+,Trung bình (10-25M),No,4549604.5,6,44248.02,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1456,Khách hàng 1456,Bình Dương,25-34,Thấp (<10M),No,4542039.36,6,32710.21,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1709,Khách hàng 1709,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4536674.55,6,27183.37,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1386,Khách hàng 1386,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),Yes,4511293.88,6,17056.48,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1276,Khách hàng 1276,Bình Dương,25-34,Khá (25-50M),No,4502207.48,6,16611.03,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1134,Khách hàng 1134,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,4500000.0,6,20000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1351,Khách hàng 1351,Đà Nẵng,25-34,Trung bình (10-25M),Yes,4500000.0,6,60000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1544,Khách hàng 1544,Hà Nội,18-24,Khá (25-50M),No,4500000.0,6,40000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1593,Khách hàng 1593,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4500000.0,6,0.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1903,Khách hàng 1903,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4493245.8,6,11166.22,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1833,Khách hàng 1833,Hà Nội,25-34,Khá (25-50M),No,4487221.33,6,16936.11,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1118,Khách hàng 1118,TP. Hồ Chí Minh,18-24,Cao (>50M),Yes,4486960.98,6,25434.8,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1203,Khách hàng 1203,Cần Thơ,18-24,Thấp (<10M),No,4486612.63,6,6433.06,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1782,Khách hàng 1782,Hà Nội,18-24,Thấp (<10M),No,4482787.96,6,21913.94,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1392,Khách hàng 1392,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4468462.45,6,13942.31,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1123,Khách hàng 1123,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4466317.51,6,4431.59,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1308,Khách hàng 1308,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,4465937.41,6,1579.69,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1473,Khách hàng 1473,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4452446.28,6,10362.23,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1343,Khách hàng 1343,Hải Phòng,25-34,Trung bình (10-25M),No,4449537.89,6,2847.69,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Core Regulars
+1398,Khách hàng 1398,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,4445943.32,6,7829.72,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1251,Khách hàng 1251,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4438405.98,6,6192.03,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1904,Khách hàng 1904,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4435762.34,6,62278.81,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1477,Khách hàng 1477,Hà Nội,35-44,Trung bình (10-25M),No,4435643.36,6,29678.22,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,4,Core Regulars
+1694,Khách hàng 1694,Hải Phòng,25-34,Thấp (<10M),No,4415061.54,6,47675.31,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,4,Unmet Need Seekers
+1874,Khách hàng 1874,Bình Dương,35-44,Khá (25-50M),No,4414995.63,6,49074.98,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1916,Khách hàng 1916,Hải Phòng,25-34,Khá (25-50M),No,4400000.0,6,1100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1244,Khách hàng 1244,Hà Nội,25-34,Trung bình (10-25M),No,4393241.39,6,47216.21,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1616,Khách hàng 1616,Hà Nội,25-34,Khá (25-50M),No,4390298.96,6,16551.49,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1223,Khách hàng 1223,TP. Hồ Chí Minh,25-34,Cao (>50M),No,4381537.32,6,28907.69,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1679,Khách hàng 1679,Cần Thơ,25-34,Trung bình (10-25M),No,4380397.97,6,3401.99,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1184,Khách hàng 1184,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,4367850.12,6,9339.24,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Core Regulars
+1376,Khách hàng 1376,Cần Thơ,45+,Khá (25-50M),Yes,4358304.76,6,14041.53,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,4,Lost / Churned Users
+1556,Khách hàng 1556,Hải Phòng,18-24,Trung bình (10-25M),Yes,4350000.0,6,0.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Lost / Churned Users
+1907,Khách hàng 1907,Hà Nội,25-34,Trung bình (10-25M),No,4350000.0,6,40000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,4,Core Regulars
+1589,Khách hàng 1589,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4340003.28,6,21200.02,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1121,Khách hàng 1121,Hải Phòng,25-34,Thấp (<10M),Yes,4332678.51,6,8163.39,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,4,Lost / Churned Users
+1577,Khách hàng 1577,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4332557.08,6,3162.79,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,4,Core Regulars
+1119,Khách hàng 1119,TP. Hồ Chí Minh,25-34,Thấp (<10M),Yes,4327980.47,6,43739.9,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1317,Khách hàng 1317,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4320464.94,6,44102.32,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1141,Khách hàng 1141,Hà Nội,25-34,Trung bình (10-25M),No,4300000.0,6,1100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1818,Khách hàng 1818,Đà Nẵng,25-34,Khá (25-50M),No,4300000.0,6,1100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1083,Khách hàng 1083,TP. Hồ Chí Minh,25-34,Khá (25-50M),Yes,4283188.44,6,8915.94,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1636,Khách hàng 1636,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,4281386.85,6,9906.94,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1521,Khách hàng 1521,Hà Nội,35-44,Khá (25-50M),No,4279799.7,6,44749.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1603,Khách hàng 1603,Hà Nội,25-34,Thấp (<10M),No,4264978.6,6,2824.89,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1549,Khách hàng 1549,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4264629.09,6,12073.14,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1939,Khách hàng 1939,Hà Nội,25-34,Trung bình (10-25M),No,4255144.03,6,4875.72,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1234,Khách hàng 1234,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4246732.15,6,63733.66,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1718,Khách hàng 1718,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4232816.46,6,31164.08,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1239,Khách hàng 1239,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4228060.64,6,9140.3,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1893,Khách hàng 1893,Bình Dương,25-34,Thấp (<10M),No,4200000.0,6,2200.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1739,Khách hàng 1739,Đà Nẵng,25-34,Cao (>50M),No,4199400.06,6,8497.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1262,Khách hàng 1262,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4198916.18,6,25444.58,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1542,Khách hàng 1542,Hà Nội,18-24,Thấp (<10M),No,4193520.85,6,2967.6,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1506,Khách hàng 1506,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4192191.63,6,47460.96,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1493,Khách hàng 1493,Hà Nội,18-24,Thấp (<10M),No,4190969.64,6,5454.85,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1397,Khách hàng 1397,TP. Hồ Chí Minh,45+,Thấp (<10M),Yes,4188226.58,6,32691.13,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1324,Khách hàng 1324,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4183440.4,6,5517.2,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1059,Khách hàng 1059,Hà Nội,35-44,Trung bình (10-25M),Yes,4177599.43,6,9238.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1149,Khách hàng 1149,Hà Nội,18-24,Thấp (<10M),No,4165581.14,6,6427.91,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1258,Khách hàng 1258,Hà Nội,18-24,Thấp (<10M),No,4157950.7,6,2289.75,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1838,Khách hàng 1838,Bình Dương,25-34,Khá (25-50M),No,4150000.0,6,40000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1408,Khách hàng 1408,Hải Phòng,25-34,Thấp (<10M),No,4144637.07,6,63223.19,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1561,Khách hàng 1561,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4142683.87,6,13213.42,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1702,Khách hàng 1702,Hà Nội,35-44,Thấp (<10M),No,4141734.7,6,23708.67,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1448,Khách hàng 1448,TP. Hồ Chí Minh,35-44,Thấp (<10M),No,4125342.0,6,2126.71,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1018,Khách hàng 1018,Hà Nội,18-24,Trung bình (10-25M),Yes,4122801.37,6,46864.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1034,Khách hàng 1034,Hà Nội,18-24,Thấp (<10M),Yes,4106509.41,6,2532.55,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1404,Khách hàng 1404,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,4088591.2,6,24942.96,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1222,Khách hàng 1222,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4081789.26,6,29408.94,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1023,Khách hàng 1023,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,4077580.28,6,3387.9,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1278,Khách hàng 1278,Đà Nẵng,35-44,Khá (25-50M),No,4060769.27,6,28403.85,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1163,Khách hàng 1163,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,4049832.37,6,42849.16,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1926,Khách hàng 1926,Hà Nội,25-34,Thấp (<10M),No,4048858.79,6,32494.29,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1096,Khách hàng 1096,Hà Nội,35-44,Trung bình (10-25M),Yes,4044911.01,6,28724.55,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1281,Khách hàng 1281,Hà Nội,25-34,Trung bình (10-25M),No,4032620.37,6,26163.1,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1073,Khách hàng 1073,Hà Nội,18-24,Trung bình (10-25M),Yes,4030120.18,6,23650.6,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1418,Khách hàng 1418,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4023599.7,6,62118.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1187,Khách hàng 1187,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,4000000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1226,Khách hàng 1226,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,4000000.0,6,1100.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1728,Khách hàng 1728,Hải Phòng,35-44,Thấp (<10M),No,3994366.06,6,41471.83,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1366,Khách hàng 1366,Hà Nội,35-44,Khá (25-50M),Yes,3971619.68,6,4858.09,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1464,Khách hàng 1464,TP. Hồ Chí Minh,25-34,Cao (>50M),No,3952672.91,6,22863.36,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1372,Khách hàng 1372,Hà Nội,18-24,Trung bình (10-25M),Yes,3900000.0,6,60000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1772,Khách hàng 1772,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,3900000.0,6,20000.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1439,Khách hàng 1439,Hà Nội,25-34,Trung bình (10-25M),No,3894750.0,6,1473.75,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1578,Khách hàng 1578,Đà Nẵng,45+,Cao (>50M),No,3874186.47,6,6870.93,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1541,Khách hàng 1541,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,3862721.81,6,43563.61,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1209,Khách hàng 1209,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,3850357.26,6,12601.79,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1476,Khách hàng 1476,Hà Nội,18-24,Thấp (<10M),No,3850000.0,6,41100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1897,Khách hàng 1897,Hà Nội,45+,Thấp (<10M),No,3850000.0,6,1100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1229,Khách hàng 1229,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,3830375.81,6,29651.88,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1074,Khách hàng 1074,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,3828865.54,6,31144.33,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1031,Khách hàng 1031,TP. Hồ Chí Minh,45+,Thấp (<10M),Yes,3817040.65,6,1085.2,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1852,Khách hàng 1852,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,3815230.23,6,5176.15,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1691,Khách hàng 1691,TP. Hồ Chí Minh,35-44,Khá (25-50M),No,3813271.02,6,7666.36,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1696,Khách hàng 1696,Hải Phòng,25-34,Khá (25-50M),No,3811932.9,6,21559.66,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1606,Khách hàng 1606,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,3805443.76,6,3727.22,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1293,Khách hàng 1293,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,3803752.27,6,1018.76,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1056,Khách hàng 1056,Hà Nội,18-24,Khá (25-50M),Yes,3800000.0,6,40000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1124,Khách hàng 1124,Hà Nội,25-34,Khá (25-50M),Yes,3800000.0,6,60000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1533,Khách hàng 1533,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,3800000.0,6,60000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1609,Khách hàng 1609,Bình Dương,25-34,Thấp (<10M),No,3800000.0,6,21100.0,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1539,Khách hàng 1539,Hải Phòng,35-44,Thấp (<10M),No,3752674.55,6,10763.37,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1637,Khách hàng 1637,Hà Nội,18-24,Trung bình (10-25M),No,3742274.97,6,44461.37,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1963,Khách hàng 1963,Hà Nội,18-24,Trung bình (10-25M),No,3739425.13,6,25197.13,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1047,Khách hàng 1047,TP. Hồ Chí Minh,45+,Cao (>50M),Yes,3729738.68,6,6848.69,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1883,Khách hàng 1883,Hải Phòng,18-24,Thấp (<10M),No,3723290.02,6,23366.45,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1288,Khách hàng 1288,Hà Nội,18-24,Trung bình (10-25M),No,3700000.0,6,41100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1327,Khách hàng 1327,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,3700000.0,6,20000.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1666,Khách hàng 1666,Hà Nội,45+,Trung bình (10-25M),No,3700000.0,6,21100.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1887,Khách hàng 1887,Hà Nội,35-44,Trung bình (10-25M),No,3700000.0,6,1100.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1171,Khách hàng 1171,Cần Thơ,35-44,Cao (>50M),No,3693663.19,6,42968.32,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1529,Khách hàng 1529,Đà Nẵng,25-34,Trung bình (10-25M),No,3678485.23,6,45392.42,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1339,Khách hàng 1339,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,3675739.14,6,25628.7,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1559,Khách hàng 1559,Hà Nội,18-24,Thấp (<10M),Yes,3674423.85,6,29872.12,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1676,Khách hàng 1676,Hà Nội,18-24,Thấp (<10M),No,3672529.72,6,25112.65,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1432,Khách hàng 1432,Hà Nội,18-24,Trung bình (10-25M),No,3671157.28,6,25355.79,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1402,Khách hàng 1402,Bình Dương,25-34,Trung bình (10-25M),No,3650000.0,6,21100.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1273,Khách hàng 1273,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,3638295.99,6,31191.48,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1563,Khách hàng 1563,Hà Nội,25-34,Khá (25-50M),Yes,3628225.88,6,2741.13,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1841,Khách hàng 1841,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,3622988.73,6,45864.94,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1388,Khách hàng 1388,TP. Hồ Chí Minh,35-44,Thấp (<10M),Yes,3619785.02,6,1598.93,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1076,Khách hàng 1076,Hà Nội,25-34,Trung bình (10-25M),Yes,3600000.0,6,21100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1661,Khách hàng 1661,Hà Nội,25-34,Trung bình (10-25M),No,3600000.0,6,21100.0,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1899,Khách hàng 1899,Hà Nội,25-34,Trung bình (10-25M),No,3589320.21,6,27446.6,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1033,Khách hàng 1033,Bình Dương,25-34,Trung bình (10-25M),Yes,3550000.0,6,21100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1072,Khách hàng 1072,Hà Nội,45+,Trung bình (10-25M),Yes,3549105.82,6,9495.52,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1831,Khách hàng 1831,Hải Phòng,18-24,Khá (25-50M),No,3508935.67,6,7644.68,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1878,Khách hàng 1878,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,3507798.64,6,23388.99,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1753,Khách hàng 1753,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,3500000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1649,Khách hàng 1649,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,3497597.86,6,24987.99,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1989,Khách hàng 1989,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,3494312.46,6,42471.56,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1764,Khách hàng 1764,Hà Nội,25-34,Trung bình (10-25M),No,3490107.67,6,2450.53,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1534,Khách hàng 1534,Bình Dương,35-44,Trung bình (10-25M),No,3487653.47,6,8188.27,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1287,Khách hàng 1287,Cần Thơ,25-34,Trung bình (10-25M),No,3476371.53,6,6381.86,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1014,Khách hàng 1014,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),Yes,3461273.54,6,24806.37,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1309,Khách hàng 1309,Hà Nội,25-34,Khá (25-50M),No,3447590.77,6,23337.95,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1969,Khách hàng 1969,TP. Hồ Chí Minh,45+,Khá (25-50M),No,3445444.61,6,25477.22,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1682,Khách hàng 1682,Hà Nội,25-34,Trung bình (10-25M),Yes,3414694.37,6,6073.47,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1714,Khách hàng 1714,Hải Phòng,18-24,Trung bình (10-25M),No,3411507.4,6,26057.54,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1082,Khách hàng 1082,TP. Hồ Chí Minh,45+,Trung bình (10-25M),Yes,3400000.0,6,20000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1334,Khách hàng 1334,Hải Phòng,35-44,Trung bình (10-25M),No,3400000.0,6,0.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1671,Khách hàng 1671,Hải Phòng,18-24,Thấp (<10M),No,3391388.56,6,11456.94,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1759,Khách hàng 1759,Hà Nội,25-34,Trung bình (10-25M),No,3385356.72,6,43926.78,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1654,Khách hàng 1654,Đà Nẵng,18-24,Trung bình (10-25M),No,3359501.28,6,3547.51,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1046,Khách hàng 1046,Bình Dương,18-24,Khá (25-50M),Yes,3350000.0,6,21100.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1729,Khách hàng 1729,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,3350000.0,6,1100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1562,Khách hàng 1562,Hà Nội,18-24,Khá (25-50M),Yes,3342317.47,6,8711.59,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1977,Khách hàng 1977,Hà Nội,25-34,Trung bình (10-25M),No,3336539.95,6,40932.7,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1179,Khách hàng 1179,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,3335526.9,6,11177.63,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1958,Khách hàng 1958,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,3322972.09,6,12114.86,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1777,Khách hàng 1777,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,3322894.85,6,4964.47,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1249,Khách hàng 1249,Hà Nội,25-34,Trung bình (10-25M),No,3320214.94,6,2201.07,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1336,Khách hàng 1336,Hà Nội,18-24,Trung bình (10-25M),No,3314691.34,6,15573.46,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1403,Khách hàng 1403,TP. Hồ Chí Minh,45+,Khá (25-50M),No,3300000.0,6,40000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1843,Khách hàng 1843,Hà Nội,25-34,Khá (25-50M),No,3281148.19,6,23505.74,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1503,Khách hàng 1503,Hà Nội,18-24,Trung bình (10-25M),No,3260437.28,6,8302.18,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1554,Khách hàng 1554,Hà Nội,18-24,Khá (25-50M),Yes,3254945.87,6,1274.73,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1362,Khách hàng 1362,Hải Phòng,18-24,Khá (25-50M),Yes,3252549.27,6,13512.74,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1773,Khách hàng 1773,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,3230990.55,6,10904.95,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1627,Khách hàng 1627,Hà Nội,18-24,Trung bình (10-25M),No,3208667.94,6,9543.34,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1532,Khách hàng 1532,Bình Dương,25-34,Thấp (<10M),No,3200000.0,6,21100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1326,Khách hàng 1326,Đà Nẵng,45+,Cao (>50M),No,3188743.16,6,29443.72,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1543,Khách hàng 1543,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,3186329.16,6,9431.65,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1004,Khách hàng 1004,Hà Nội,25-34,Trung bình (10-25M),Yes,3176291.72,6,11631.46,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1021,Khách hàng 1021,Hà Nội,25-34,Trung bình (10-25M),Yes,3175893.47,6,1379.47,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1721,Khách hàng 1721,Đà Nẵng,45+,Trung bình (10-25M),No,3150042.48,6,7350.21,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1358,Khách hàng 1358,TP. Hồ Chí Minh,18-24,Cao (>50M),Yes,3150000.0,6,20000.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1986,Khách hàng 1986,Hà Nội,18-24,Trung bình (10-25M),No,3142481.0,6,7712.41,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1656,Khách hàng 1656,Cần Thơ,45+,Thấp (<10M),No,3118593.65,6,2692.97,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1391,Khách hàng 1391,Hà Nội,25-34,Thấp (<10M),Yes,3100000.0,6,1100.0,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1501,Khách hàng 1501,Hà Nội,25-34,Thấp (<10M),No,3100000.0,6,1100.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1996,Khách hàng 1996,Hà Nội,25-34,Thấp (<10M),No,3100000.0,6,20000.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1854,Khách hàng 1854,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,3079025.16,6,6895.13,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1632,Khách hàng 1632,Hà Nội,18-24,Trung bình (10-25M),No,3069523.3,6,4597.62,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1961,Khách hàng 1961,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,3034567.18,6,21672.84,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1807,Khách hàng 1807,Hà Nội,25-34,Trung bình (10-25M),No,2992841.62,6,5464.21,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1614,Khách hàng 1614,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,2969780.34,6,28848.91,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1658,Khách hàng 1658,Đà Nẵng,25-34,Trung bình (10-25M),No,2964137.51,6,9320.68,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1537,Khách hàng 1537,Hà Nội,35-44,Trung bình (10-25M),No,2962268.68,6,9661.35,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1927,Khách hàng 1927,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2955668.9,6,2278.34,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1708,Khách hàng 1708,TP. Hồ Chí Minh,18-24,Khá (25-50M),No,2950000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1508,Khách hàng 1508,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2946272.6,6,5731.36,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1228,Khách hàng 1228,Hà Nội,25-34,Khá (25-50M),No,2924883.57,6,23124.42,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1591,Khách hàng 1591,Hà Nội,18-24,Khá (25-50M),No,2920729.27,6,5703.65,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1137,Khách hàng 1137,Hà Nội,45+,Trung bình (10-25M),No,2907589.98,6,11287.95,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1208,Khách hàng 1208,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,2906048.81,6,4630.24,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1693,Khách hàng 1693,Hà Nội,18-24,Trung bình (10-25M),No,2900589.9,6,29252.95,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1821,Khách hàng 1821,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2900000.0,6,0.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1687,Khách hàng 1687,TP. Hồ Chí Minh,18-24,Thấp (<10M),No,2896349.02,6,23481.75,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1219,Khách hàng 1219,Hải Phòng,18-24,Trung bình (10-25M),No,2875687.57,6,3378.44,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1077,Khách hàng 1077,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),Yes,2863302.01,6,10816.51,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1814,Khách hàng 1814,Đà Nẵng,18-24,Trung bình (10-25M),No,2847391.37,6,4236.96,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1294,Khách hàng 1294,Hà Nội,18-24,Khá (25-50M),No,2829819.24,6,4999.09,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1126,Khách hàng 1126,Đà Nẵng,25-34,Khá (25-50M),Yes,2825732.85,6,6628.66,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1472,Khách hàng 1472,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2800000.0,6,20000.0,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1522,Khách hàng 1522,TP. Hồ Chí Minh,25-34,Khá (25-50M),No,2800000.0,6,0.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1806,Khách hàng 1806,Hải Phòng,18-24,Thấp (<10M),No,2800000.0,6,1100.0,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1723,Khách hàng 1723,Hà Nội,18-24,Thấp (<10M),No,2764660.71,6,26073.31,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1546,Khách hàng 1546,Hà Nội,35-44,Thấp (<10M),No,2750000.0,6,20000.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1468,Khách hàng 1468,Đà Nẵng,18-24,Thấp (<10M),No,2746621.36,6,5483.11,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1148,Khách hàng 1148,TP. Hồ Chí Minh,45+,Khá (25-50M),No,2700000.0,6,20000.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1338,Khách hàng 1338,Hà Nội,45+,Trung bình (10-25M),No,2700000.0,6,0.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1906,Khách hàng 1906,TP. Hồ Chí Minh,45+,Trung bình (10-25M),No,2700000.0,6,0.0,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1348,Khách hàng 1348,Hà Nội,18-24,Trung bình (10-25M),No,2650000.0,6,1100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1507,Khách hàng 1507,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,2622186.14,6,2210.93,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1382,Khách hàng 1382,Hà Nội,25-34,Thấp (<10M),Yes,2569807.57,6,25349.04,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Lost / Churned Users
+1662,Khách hàng 1662,Hà Nội,25-34,Trung bình (10-25M),No,2551710.2,6,3858.55,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1909,Khách hàng 1909,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,2539213.95,6,2696.07,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1232,Khách hàng 1232,Hà Nội,18-24,Trung bình (10-25M),No,2500000.0,6,0.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1142,Khách hàng 1142,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2496603.86,6,6483.01,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1652,Khách hàng 1652,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2473337.98,6,1966.69,1,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1713,Khách hàng 1713,TP. Hồ Chí Minh,18-24,Trung bình (10-25M),No,2470635.96,6,6603.18,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1297,Khách hàng 1297,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2455463.19,6,22777.32,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1256,Khách hàng 1256,Hà Nội,35-44,Thấp (<10M),No,2450000.0,6,20000.0,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1037,Khách hàng 1037,TP. Hồ Chí Minh,18-24,Thấp (<10M),Yes,2446231.23,6,10481.17,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1466,Khách hàng 1466,Hà Nội,18-24,Cao (>50M),No,2436217.02,6,3281.09,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1749,Khách hàng 1749,TP. Hồ Chí Minh,25-34,Thấp (<10M),No,2395355.26,6,4976.78,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1279,Khách hàng 1279,Hà Nội,35-44,Thấp (<10M),No,2383944.63,6,5769.72,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1911,Khách hàng 1911,Hà Nội,18-24,Thấp (<10M),No,2356704.51,6,8783.52,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1269,Khách hàng 1269,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,2350000.0,6,21100.0,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1597,Khách hàng 1597,Hà Nội,35-44,Thấp (<10M),No,2313419.37,6,1567.1,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Core Regulars
+1767,Khách hàng 1767,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,2301953.23,6,5509.77,0,1,Ưu tiên đưa vào Product Roadmap tính năng chia tiền nhóm và tích lũy tiền lẻ,5,Unmet Need Seekers
+1438,Khách hàng 1438,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,2245917.8,6,4479.59,3,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1231,Khách hàng 1231,Bình Dương,25-34,Trung bình (10-25M),No,2245207.88,6,1226.04,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1172,Khách hàng 1172,TP. Hồ Chí Minh,35-44,Trung bình (10-25M),No,2238505.29,6,1192.53,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1029,Khách hàng 1029,Hà Nội,35-44,Khá (25-50M),Yes,2198064.45,6,2340.32,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1349,Khách hàng 1349,Hà Nội,45+,Khá (25-50M),No,2170975.17,6,9354.87,2,0,Thiết lập luồng chuyển tiếp cuộc gọi gặp trực tiếp nhân viên khi bot không giải quyết được trong 2 phút,5,Core Regulars
+1461,Khách hàng 1461,Cần Thơ,25-34,Cao (>50M),No,2115905.95,6,2579.53,2,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1492,Khách hàng 1492,Bình Dương,25-34,Trung bình (10-25M),No,2100516.68,6,5002.59,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars
+1943,Khách hàng 1943,Bình Dương,25-34,Trung bình (10-25M),No,2053584.71,6,4367.92,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1551,Khách hàng 1551,Đà Nẵng,18-24,Trung bình (10-25M),Yes,1895427.43,6,2227.14,2,0,Cải thiện thuật toán nhận diện khuôn mặt trong điều kiện thiếu sáng và hướng dẫn quét NFC,5,Lost / Churned Users
+1953,Khách hàng 1953,TP. Hồ Chí Minh,25-34,Trung bình (10-25M),No,1840073.38,6,5200.37,0,0,Duy trì hiệu năng và tiếp tục phát huy các chương trình khuyến mãi,5,Core Regulars
+1253,Khách hàng 1253,Hà Nội,18-24,Trung bình (10-25M),No,1783795.71,6,2168.98,1,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Core Regulars
+1098,Khách hàng 1098,Hải Phòng,18-24,Thấp (<10M),Yes,1700000.0,6,0.0,2,0,Mở rộng băng thông giờ cao điểm 11h-13h và tối ưu luồng retry giao dịch,5,Lost / Churned Users
+1547,Khách hàng 1547,Bình Dương,18-24,Trung bình (10-25M),No,1650000.0,6,0.0,1,0,Rà soát biểu phí rút tiền và công khai minh bạch điều kiện miễn phí,5,Core Regulars

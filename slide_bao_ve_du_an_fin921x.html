@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bảo vệ Dự án 1 FIN921x - Market Intelligence & AI-driven Insights</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #0f172a; color: #f8fafc; overflow: hidden; }
+  .deck { width: 100vw; height: 100vh; position: relative; }
+  .slide {
+    display: none; width: 100%; height: 100%; padding: 64px 88px;
+    flex-direction: column; justify-content: space-between;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  }
+  .slide.active { display: flex; }
+  .badge { display: inline-block; background: #2563eb; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+  h1 { font-size: 40px; color: #ffffff; margin-bottom: 24px; line-height: 1.25; }
+  h2 { font-size: 24px; color: #93c5fd; margin-bottom: 14px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 10px; }
+  .grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 22px; margin-top: 10px; }
+  .card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 14px; padding: 26px; }
+  .kpi { font-size: 44px; font-weight: 800; color: #38bdf8; margin-bottom: 8px; }
+  .kpi.red { color: #f87171; }
+  .kpi.green { color: #4ade80; }
+  p, li { font-size: 20px; line-height: 1.55; color: #e2e8f0; }
+  ul { padding-left: 24px; }
+  li { margin-bottom: 10px; }
+  .flow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 24px 0; }
+  .step { flex: 1; background: #1e3a8a; border: 1px solid #3b82f6; border-radius: 12px; padding: 20px; text-align: center; font-size: 18px; font-weight: 600; }
+  .arrow { font-size: 28px; color: #60a5fa; font-weight: bold; }
+  .footer { display: flex; justify-content: space-between; align-items: center; color: #94a3b8; font-size: 15px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 16px; }
+  .nav-hint { background: rgba(255,255,255,0.08); padding: 6px 14px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<div class="deck">
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+    <div>
+      <span class="badge">SLIDE 1 / 6 • ĐẶT VẤN ĐỀ (2 PHÚT)</span>
+      <h1>FIN921x: Market Intelligence & AI-driven Insights</h1>
+      <div class="grid3">
+        <div class="card"><div class="kpi red">58.0%</div><p>Phản hồi tiêu cực (39% 1 sao + 19% 2 sao) trên 2,000 reviews đa kênh</p></div>
+        <div class="card"><div class="kpi red">22.00%</div><p>Tỷ lệ rời bỏ (Baseline Churn Rate) ở mức báo động đỏ ngành Fintech</p></div>
+        <div class="card"><div class="kpi">10.50%</div><p>Giao dịch thất bại (Failed) trên tổng 6,000 giao dịch thực tế</p></div>
+      </div>
+      <div class="card" style="margin-top:24px;">
+        <h2>Nghịch lý dữ liệu</h2>
+        <p>SQL thuần trên bảng giao dịch chỉ cho biết <b>chuyện gì đã xảy ra</b> (khách ngừng chuyển tiền), không trả lời được <b>tại sao họ bỏ đi</b> và thị trường đang thiếu tính năng gì (Unmet Needs).</p>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Nhấn phím mũi tên ← / → để chuyển Slide</span></div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div>
+      <span class="badge">SLIDE 2 / 6 • KIẾN TRÚC PIPELINE (2 PHÚT)</span>
+      <h1>Kiến trúc End-to-End: Text-to-Table -> 3NF -> Data Mart</h1>
+      <div class="flow">
+        <div class="step">1. Colab EDA<br/>(UTF-8, 3 CSV)</div><div class="arrow">→</div>
+        <div class="step">2. GenAI LLM<br/>(6 nhóm Taxonomy)</div><div class="arrow">→</div>
+        <div class="step">3. Staging TEXT<br/>(Defensive ETL)</div><div class="arrow">→</div>
+        <div class="step">4. Schema 3NF<br/>(PK/FK, 3 Views)</div><div class="arrow">→</div>
+        <div class="step">5. BI 3 Trang<br/>(DAX & Scatter)</div>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <h2>Tại sao cần Staging 100% TEXT?</h2>
+          <p>Hứng an toàn 100% dữ liệu thô tránh văng lỗi định dạng khi import hàng loạt, sau đó mới làm sạch và ép kiểu sang bảng chuẩn.</p>
+        </div>
+        <div class="card">
+          <h2>Tại sao chuẩn hóa 3NF?</h2>
+          <p>Tách <code>users</code> (1) — <code>transactions</code> (N) và <code>ai_review_insights</code> (N) để triệt tiêu bẫy nhân bản dòng (Fan-out Trap) khi tính tổng dòng tiền.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Slide 2 / 6</span></div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div>
+      <span class="badge">SLIDE 3 / 6 • PHÁT HIỆN TỪ SQL ĐỐI CHIẾU (2 PHÚT)</span>
+      <h1>Lượng hóa Thiệt hại Dòng tiền & Version Drift</h1>
+      <div class="grid2">
+        <div class="card">
+          <h2>Truy vấn 1: Churn theo Pain-point</h2>
+          <ul>
+            <li><b>Lỗi giao dịch & Hệ thống</b> (575 reviews): Churn vọt lên <b>38.29%</b>, giao dịch lỗi <b>18.52%</b>, ảnh hưởng hơn <b>4.0 tỷ VNĐ</b>.</li>
+            <li><b>Nhu cầu tính năng mới</b> (414 reviews): Churn chỉ <b>3.33%</b> — cơ hội tăng trưởng thị phần.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Truy vấn 2 & 3: LAG() & NTILE(5)</h2>
+          <ul>
+            <li><b>LAG()</b> phát hiện bản cập nhật <code>v3.4.0</code> tụt sao mạnh xuống <b>2.09</b> (<code>-0.43</code> điểm, 86.94% tiêu cực) trước khi hồi ở <code>v3.5.0</code>.</li>
+            <li><b>NTILE(5)</b> khoanh vùng chính xác <b>154 khách VIP rủi ro cao</b> (<code>High-Value at Risk</code>).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Slide 3 / 6</span></div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <div>
+      <span class="badge">SLIDE 4 / 6 • TỐI ƯU HÓA DATABASE (1 PHÚT)</span>
+      <h1>Stored Function & Tăng tốc truy vấn với B-Tree Index</h1>
+      <div class="grid2">
+        <div class="card">
+          <h2>Trước khi đánh Index</h2>
+          <div class="kpi red">Seq Scan</div>
+          <p>CSDL quét tuần tự toàn bộ bảng <code>users</code> và <code>ai_review_insights</code> khi lọc theo <code>city</code> và <code>pain_point_category</code>.</p>
+        </div>
+        <div class="card">
+          <h2>Sau khi tạo B-Tree Index</h2>
+          <div class="kpi green">Bitmap Index Scan</div>
+          <p>Tạo <code>idx_users_city</code> & <code>idx_reviews_pain_point</code> giúp chuyển kế hoạch thực thi qua Index Scan trên <code>EXPLAIN ANALYZE</code>, giảm 40–50% độ trễ ở dữ liệu lớn.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Slide 4 / 6</span></div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <div>
+      <span class="badge">SLIDE 5 / 6 • DEMO DASHBOARD 3 TRANG (3–4 PHÚT)</span>
+      <h1>Kể chuyện dữ liệu: What -> So What -> Now What</h1>
+      <div class="grid3">
+        <div class="card"><h2>Trang 1: Market & VoC</h2><p>4 KPI Cards, xếp hạng 6 nhóm Taxonomy và xu hướng Rating theo <code>app_version</code>.</p></div>
+        <div class="card"><h2>Trang 2: Impact Matrix</h2><p>Đối chiếu <code>group_churn_rate_pct</code> với <code>tx_failure_rate_pct</code> bằng công thức gia quyền <code>SUM/SUM</code>.</p></div>
+        <div class="card"><h2>Trang 3: Scatter Map</h2><p>Phân tách 4 góc phần tư: Vùng Đỏ giải cứu 154 VIP vs Vùng Tím 141 Unmet Need Seekers.</p></div>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Slide 5 / 6</span></div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <div>
+      <span class="badge">SLIDE 6 / 6 • LỘ TRÌNH CẢI TIẾN SẢN PHẨM (2 PHÚT)</span>
+      <h1>Product Roadmap theo Ma trận Impact vs. Effort</h1>
+      <div class="grid2">
+        <div class="card">
+          <h2>Ngắn hạn (1–3 tháng): Cầm máu Churn</h2>
+          <ul>
+            <li>Mở rộng băng thông thanh toán khung giờ cao điểm <b>11h–13h</b> và tối ưu luồng retry OTP.</li>
+            <li>Nâng cấp tổng đài tự động đặt lịch gọi lại (Call-back) sau 2 phút cho nhóm <code>High-Value at Risk</code>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>Trung hạn (3–6 tháng): Tăng trưởng</h2>
+          <ul>
+            <li>Ra mắt tính năng <b>Chia tiền nhóm (Split Bill)</b> & <b>Tích lũy tiền lẻ</b> cho Gen Z tại Hà Nội & TP.HCM.</li>
+            <li>Thiết kế gói miễn phí rút tiền cho khách VIP chi tiêu từ 10 triệu VNĐ/tháng.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer"><span>FinSmart — Phase 3 Data Analyst</span><span class="nav-hint">Slide 6 / 6 • Cảm ơn Hội đồng!</span></div>
+  </section>
+</div>
+<script>
+  const slides = document.querySelectorAll('.slide');
+  let cur = 0;
+  function show(i) {
+    slides[cur].classList.remove('active');
+    cur = (i + slides.length) % slides.length;
+    slides[cur].classList.add('active');
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'ArrowRight' || e.key === ' ') show(cur + 1);
+    if (e.key === 'ArrowLeft') show(cur - 1);
+  });
+</script>
+</body>
+</html>

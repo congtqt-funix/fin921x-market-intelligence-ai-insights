@@ -1,0 +1,7 @@
+pain_point_category,feature_impacted,total_feedback_count,avg_severity_score,avg_satisfaction_rating,total_impacted_users,churned_users_count,group_churn_rate_pct,total_transactions_run,failed_tx_count,tx_failure_rate_pct,total_transaction_volume,total_fee_revenue
+Chăm sóc khách hàng,Tổng đài & Kênh hỗ trợ in-app,179,4.75,1.25,179,50,27.93,1074,137,12.76,2130009788.39,10127698.93
+Lỗi giao dịch & Hệ thống,Hạ tầng thanh toán & OTP,575,4.74,1.26,350,134,38.29,2100,389,18.52,4000680191.58,19440950.92
+Nhu cầu tính năng mới (Unmet Needs),Phát triển tính năng mới,414,2.0,4.0,180,6,3.33,1080,49,4.54,1989959396.31,9869447.03
+Phí dịch vụ & Chi phí ẩn,Chính sách biểu phí,322,4.43,1.77,200,50,25.0,1200,102,8.5,2348005306.14,11725026.55
+Trải nghiệm eKYC & Đăng nhập,Module eKYC & Sinh trắc học,220,3.68,1.95,130,26,20.0,780,62,7.95,1568909667.14,7831898.37
+Trải nghiệm tích cực,Trải nghiệm chung,290,1.0,5.0,140,4,2.86,840,28,3.33,1657941971.45,7796609.81

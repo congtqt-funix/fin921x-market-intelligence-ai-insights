@@ -1,0 +1,62 @@
+// ==============================================================================
+// BỘ CÔNG THỨC DAX CHUẨN: DỰ ÁN MARKET INTELLIGENCE & AI-DRIVEN INSIGHTS
+// Bảng chứa thước đo: _MarketMeasures
+// ==============================================================================
+
+// 1. Tổng số phản hồi khách hàng (Total Reviews)
+Total Feedback = COUNTROWS(vw_market_voc_overview)
+
+// 2. Điểm đánh giá sao trung bình (Avg Rating 1-5)
+Avg Star Rating = AVERAGE(vw_market_voc_overview[rating])
+
+// 3. Tỷ lệ cảm xúc tiêu cực (% Negative Sentiment)
+Negative Sentiment Rate % = 
+DIVIDE(
+    CALCULATE(COUNTROWS(vw_market_voc_overview), vw_market_voc_overview[sentiment] = "Negative"),
+    COUNTROWS(vw_market_voc_overview),
+    0
+) * 100
+
+// 4. Tỷ lệ cảm xúc tích cực (% Positive Sentiment)
+Positive Sentiment Rate % = 
+DIVIDE(
+    CALCULATE(COUNTROWS(vw_market_voc_overview), vw_market_voc_overview[sentiment] = "Positive"),
+    COUNTROWS(vw_market_voc_overview),
+    0
+) * 100
+
+// 5. Tổng dòng tiền người dùng phàn nàn đã thực hiện ($/VNĐ)
+Total Affected Transaction Volume = SUM(vw_ai_transaction_matrix[total_transaction_volume])
+
+// 6. Tổng doanh thu phí giao dịch thu được ($/VNĐ)
+Total Fee Revenue = SUM(vw_ai_transaction_matrix[total_fee_revenue])
+
+// 7. Tỷ lệ giao dịch thất bại bình quân (% Failed Rate)
+Blended Failure Rate % = 
+DIVIDE(
+    SUM(vw_ai_transaction_matrix[failed_tx_count]),
+    SUM(vw_ai_transaction_matrix[total_transactions_run]),
+    0
+) * 100
+
+// 8. Tỷ lệ rời bỏ app của nhóm người dùng phàn nàn (% Churn Rate)
+Affected User Churn Rate % = 
+DIVIDE(
+    SUM(vw_ai_transaction_matrix[churned_users_count]),
+    SUM(vw_ai_transaction_matrix[total_impacted_users]),
+    0
+) * 100
+
+// 9. Dòng tiền rủi ro mất đi từ nhóm High-Value at Risk (Value at Risk)
+High Value at Risk Volume = 
+CALCULATE(
+    SUM(vw_strategic_segments[total_spend]),
+    vw_strategic_segments[strategic_segment] = "High-Value at Risk"
+)
+
+// 10. Số lượng người dùng tìm kiếm tính năng mới (Unmet Needs Count)
+Unmet Needs User Count = 
+CALCULATE(
+    COUNTROWS(vw_strategic_segments),
+    vw_strategic_segments[has_unmet_needs] = 1
+)

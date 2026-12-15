@@ -1,0 +1,50 @@
+// ==============================================================================
+// BỘ TRƯỜNG TÍNH TOÁN (CALCULATED FIELDS) CHO GOOGLE LOOKER STUDIO
+// Nguyên tắc: Mỗi trang Dashboard gắn 1 Data Source (File CSV View từ Tuần 3)
+// để tránh lỗi nhân bản dòng (Fan-out Trap) và không cần Blend Data phức tạp.
+// ==============================================================================
+
+// ------------------------------------------------------------------------------
+// TRANG 1: MARKET & VOC LANDSCAPE -> Data Source: vw_market_voc_overview.csv
+// ------------------------------------------------------------------------------
+
+// 1. Total Feedback (Tổng số phản hồi)
+COUNT(review_id)
+
+// 2. Avg Star Rating (Điểm đánh giá sao trung bình)
+AVG(rating)
+
+// 3. Negative Sentiment Rate % (Định dạng kiểu dữ liệu: Phần trăm / Percent)
+SUM(CASE WHEN sentiment = "Negative" THEN 1 ELSE 0 END) / COUNT(review_id)
+
+// 4. Positive Sentiment Rate % (Định dạng kiểu dữ liệu: Phần trăm / Percent)
+SUM(CASE WHEN sentiment = "Positive" THEN 1 ELSE 0 END) / COUNT(review_id)
+
+
+// ------------------------------------------------------------------------------
+// TRANG 2: AI INSIGHTS VS TRANSACTION IMPACT -> Data Source: vw_ai_transaction_matrix.csv
+// ------------------------------------------------------------------------------
+
+// 5. Total Affected Transaction Volume (Tổng dòng tiền bị ảnh hưởng - VNĐ)
+SUM(total_transaction_volume)
+
+// 6. Total Fee Revenue (Tổng doanh thu phí - VNĐ)
+SUM(total_fee_revenue)
+
+// 7. Blended Failure Rate % (Tỷ lệ giao dịch lỗi GIA QUYỀN - Định dạng: Percent)
+// LƯU Ý: Tuyệt đối KHÔNG dùng AVG(tx_failure_rate_pct), phải lấy SUM / SUM!
+SUM(failed_tx_count) / SUM(total_transactions_run)
+
+// 8. Affected User Churn Rate % (Tỷ lệ rời bỏ GIA QUYỀN - Định dạng: Percent)
+SUM(churned_users_count) / SUM(total_impacted_users)
+
+
+// ------------------------------------------------------------------------------
+// TRANG 3: STRATEGIC OPPORTUNITIES -> Data Source: vw_strategic_segments.csv
+// ------------------------------------------------------------------------------
+
+// 9. High Value at Risk Volume (Tổng dòng tiền của 154 khách VIP đang có nguy cơ mất)
+SUM(CASE WHEN strategic_segment = "High-Value at Risk" THEN total_spend ELSE 0 END)
+
+// 10. Unmet Needs User Count (Số lượng người dùng đề xuất tính năng mới)
+SUM(has_unmet_needs)
